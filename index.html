@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Summer 2027 College ID Camps: D1 Men&#x27;s Soccer</title>
+<title>Summer 2027 College ID Camps: D1 &amp; D2 Men&#x27;s Soccer</title>
 <style>
 :root{--bg:#f5f7f6;--card:#fff;--ink:#14211b;--muted:#45554d;--brand:#0b4f3a;--brand2:#0f6b4e;--line:#d9e1dd;
 --open-bg:#e3f4ea;--open-ink:#0b4f2c;--pend-bg:#fff3d1;--pend-ink:#6a4a00;--flag-bg:#fde8e4;--flag-ink:#8a1f12;--warn-bg:#eceff1;--warn-ink:#37474f}
@@ -30,6 +30,8 @@ h2{font-size:1.2rem;margin:22px 0 10px}
 .card.unconf{border-style:dashed;border-width:2px;border-color:#90a4ae}
 .card h3{font-size:1.15rem;margin:0}
 .meta{margin:2px 0 0;color:var(--muted);font-size:.92rem}
+.div-badge{display:inline-block;vertical-align:middle;font-size:.72rem;font-weight:800;letter-spacing:.04em;border-radius:6px;padding:2px 7px;margin-left:6px;background:#0b4f3a;color:#fff}
+.tag.div{background:#0b4f3a;color:#fff;border-color:#0b4f3a}
 .rank{display:inline-block;margin:8px 0 0;font-size:.9rem;font-weight:600;color:var(--muted);background:#f1f3f2;border-radius:6px;padding:3px 9px}
 .rank.ranked{color:#0b3d6b;background:#e4eef8}
 .badges{margin:10px 0 4px}
@@ -109,7 +111,7 @@ html{scroll-behavior:smooth}
  .grid{grid-template-columns:1fr 1fr}
  h1{font-size:1.9rem}
  .notposted{columns:2}
- .filter-row{grid-template-columns:320px 320px}
+ .filter-row{grid-template-columns:240px 240px 240px}
 }
 @media (min-width:1040px){.grid{grid-template-columns:1fr 1fr 1fr}.notposted{columns:3}}
 </style>
@@ -117,17 +119,19 @@ html{scroll-behavior:smooth}
 <body>
 <header>
   <div class="wrap">
-    <h1>Summer 2027 College ID Camps: D1 Men&#x27;s Soccer</h1>
+    <h1>Summer 2027 College ID Camps: D1 &amp; D2 Men&#x27;s Soccer</h1>
     <p class="updated">Last updated: December 9, 2026 (Eastern)</p>
     <p class="updated"><strong>Next update: Monday, December 14, 2026, around 9 AM Eastern</strong></p>
-    <p class="updated poll">National ranks are from the United Soccer Coaches poll of Nov 10, 2026.</p>
-    <p class="summary">11 D1 programs have posted summer 2027 ID camp dates, plus 2 unconfirmed (out of 213 D1 men&#x27;s programs checked).</p>
+    <p class="updated poll">National ranks are from the United Soccer Coaches polls (D1: United Soccer Coaches poll of Nov 10, 2026; D2: United Soccer Coaches NCAA D2 poll of Dec 8, 2026).</p>
+    <p class="summary">13 programs (11 D1, 2 D2) have posted summer 2027 ID camp dates, plus 2 unconfirmed (out of 415 D1 and D2 men&#x27;s programs checked).</p>
     <p class="jump"><a href="#glance">See which camps overlap ↓</a></p>
   </div>
 </header>
 <main class="wrap">
   <div class="filters" role="search" aria-label="Filter camps">
     <div class="filter-row">
+      <div><label for="f-div">Division</label>
+        <select id="f-div"><option value="">D1 and D2</option><option value="D1">D1 only</option><option value="D2">D2 only</option></select></div>
       <div><label for="f-region">Region</label>
         <select id="f-region"><option value="">All regions</option><option value="Florida">Florida</option><option value="Mid-Atlantic/Carolinas">Mid-Atlantic/Carolinas</option><option value="Midwest">Midwest</option><option value="Mountain/Texas">Mountain/Texas</option><option value="Northeast">Northeast</option></select></div>
       <div><label for="f-state">State</label>
@@ -138,12 +142,12 @@ html{scroll-behavior:smooth}
 
   <section data-section="posted" aria-labelledby="h-posted">
     <h2 id="h-posted">Posted summer 2027 ID camps</h2>
-    <p class="legend">Sorted by earliest summer date. ⚠ marks a clash with MLS NEXT Cup (Jun 5–13, 2027).</p>
-    <div class="grid"><article class="card" id="camp-missouri-state-university" data-region="Midwest" data-state="Missouri">
+    <p class="legend">Division is shown on each camp. Sorted by earliest summer date. ⚠ marks a clash with MLS NEXT Cup (Jun 5–13, 2027).</p>
+    <div class="grid"><article class="card" id="camp-missouri-state-university" data-region="Midwest" data-state="Missouri" data-division="D1">
   <div class="card-head">
-    <h3>Missouri State University</h3>
+    <h3>Missouri State University <span class="div-badge">D1</span></h3>
     <p class="meta">Missouri &middot; American Conference</p>
-    <p class="rank ranked">National rank: #16</p>
+    <p class="rank ranked">National rank: D1 #16</p>
   </div>
   <div class="badges"><span class="badge open">Registration open</span></div>
   <dl>
@@ -153,11 +157,11 @@ html{scroll-behavior:smooth}
   </dl>
   <p class="flag">⚠ Overlaps MLS NEXT Cup (Jun 5–13, 2027)</p>
   <div class="btns"><a class="btn" href="https://register.ryzer.com/camp.cfm?sport=7&amp;id=346852" target="_blank" rel="noopener">Register</a></div>
-</article><article class="card" id="camp-university-of-north-carolina-at-asheville" data-region="Mid-Atlantic/Carolinas" data-state="North Carolina">
+</article><article class="card" id="camp-university-of-north-carolina-at-asheville" data-region="Mid-Atlantic/Carolinas" data-state="North Carolina" data-division="D1">
   <div class="card-head">
-    <h3>University of North Carolina at Asheville</h3>
+    <h3>University of North Carolina at Asheville <span class="div-badge">D1</span></h3>
     <p class="meta">North Carolina &middot; Big South Conference</p>
-    <p class="rank">National rank: Unranked (not in top 25)</p>
+    <p class="rank">National rank: Unranked in D1 (not in top 25)</p>
   </div>
   <div class="badges"><span class="badge open">Registration open</span></div>
   <dl>
@@ -167,11 +171,11 @@ html{scroll-behavior:smooth}
   </dl>
   <p class="flag">⚠ Some dates overlap MLS NEXT Cup (Jun 5–13, 2027)</p>
   <div class="btns"><a class="btn" href="https://register.ryzer.com/camp.cfm?sport=7&amp;id=344393" target="_blank" rel="noopener">Register: Jun 5–6</a><a class="btn secondary" href="https://register.ryzer.com/camp.cfm?sport=7&amp;id=344399" target="_blank" rel="noopener">Register: Jul 24</a></div>
-</article><article class="card" id="camp-university-of-south-florida" data-region="Florida" data-state="Florida">
+</article><article class="card" id="camp-university-of-south-florida" data-region="Florida" data-state="Florida" data-division="D1">
   <div class="card-head">
-    <h3>University of South Florida</h3>
+    <h3>University of South Florida <span class="div-badge">D1</span></h3>
     <p class="meta">Florida &middot; American Conference</p>
-    <p class="rank">National rank: Unranked (not in top 25)</p>
+    <p class="rank">National rank: Unranked in D1 (not in top 25)</p>
   </div>
   <div class="badges"><span class="badge open">Registration open</span></div>
   <dl>
@@ -181,11 +185,25 @@ html{scroll-behavior:smooth}
   </dl>
   <p class="flag">⚠ Some dates overlap MLS NEXT Cup (Jun 5–13, 2027)</p>
   <div class="btns"><a class="btn" href="https://portal.campnetwork.com/Register/Register.php?camp_id=399040" target="_blank" rel="noopener">Register</a></div>
-</article><article class="card" id="camp-george-mason-university" data-region="Mid-Atlantic/Carolinas" data-state="Virginia">
+</article><article class="card" id="camp-florida-southern-college" data-region="Florida" data-state="Florida" data-division="D2">
   <div class="card-head">
-    <h3>George Mason University</h3>
+    <h3>Florida Southern College <span class="div-badge">D2</span></h3>
+    <p class="meta">Florida &middot; Sunshine State Conference</p>
+    <p class="rank">National rank: Unranked in D2 (not in top 25)</p>
+  </div>
+  <div class="badges"><span class="badge open">Registration open</span></div>
+  <dl>
+    <dt>Dates</dt><dd>One-Day ID Camps Jun 12 and Jul 24, 2027 (also Jan 9 and Mar 13, 2027)</dd>
+    <dt>Price</dt><dd>$200 per player per session (plus small online fee)</dd>
+    <dt>Ages / grades</dt><dd>High school boys</dd>
+  </dl>
+  <p class="flag">⚠ Some dates overlap MLS NEXT Cup (Jun 5–13, 2027)</p>
+  <div class="btns"><a class="btn" href="https://www.ahelitesoccercamps.com/content/id-camps/june-id-camp" target="_blank" rel="noopener">Register: Jun 12</a><a class="btn secondary" href="https://www.ahelitesoccercamps.com/content/id-camps/july-id-camp" target="_blank" rel="noopener">Register: Jul 24</a></div>
+</article><article class="card" id="camp-george-mason-university" data-region="Mid-Atlantic/Carolinas" data-state="Virginia" data-division="D1">
+  <div class="card-head">
+    <h3>George Mason University <span class="div-badge">D1</span></h3>
     <p class="meta">Virginia &middot; Atlantic 10 Conference</p>
-    <p class="rank">National rank: Unranked (not in top 25)</p>
+    <p class="rank">National rank: Unranked in D1 (not in top 25)</p>
   </div>
   <div class="badges"><span class="badge open">Registration open</span></div>
   <dl>
@@ -195,11 +213,11 @@ html{scroll-behavior:smooth}
   </dl>
   <p class="flag">⚠ Some dates overlap MLS NEXT Cup (Jun 5–13, 2027)</p>
   <div class="btns"><a class="btn" href="https://register.ryzer.com/camp.cfm?id=347218&amp;ryzer=1" target="_blank" rel="noopener">Register: Jun 12–13</a><a class="btn secondary" href="https://register.ryzer.com/camp.cfm?id=347219&amp;ryzer=1" target="_blank" rel="noopener">Register: Jul 9–10</a><a class="btn secondary" href="https://register.ryzer.com/camp.cfm?id=347220&amp;ryzer=1" target="_blank" rel="noopener">Register: Jul 30–31</a></div>
-</article><article class="card" id="camp-university-of-dayton" data-region="Midwest" data-state="Ohio">
+</article><article class="card" id="camp-university-of-dayton" data-region="Midwest" data-state="Ohio" data-division="D1">
   <div class="card-head">
-    <h3>University of Dayton</h3>
+    <h3>University of Dayton <span class="div-badge">D1</span></h3>
     <p class="meta">Ohio &middot; Atlantic 10 Conference</p>
-    <p class="rank">National rank: Unranked (not in top 25)</p>
+    <p class="rank">National rank: Unranked in D1 (not in top 25)</p>
   </div>
   <div class="badges"><span class="badge open">Registration open</span></div>
   <dl>
@@ -209,11 +227,11 @@ html{scroll-behavior:smooth}
   </dl>
   <p class="flag">⚠ Some dates overlap MLS NEXT Cup (Jun 5–13, 2027)</p>
   <div class="btns"><a class="btn" href="http://www.daytonsocceracademy.com" target="_blank" rel="noopener">Register</a></div>
-</article><article class="card" id="camp-wofford-college" data-region="Mid-Atlantic/Carolinas" data-state="South Carolina">
+</article><article class="card" id="camp-wofford-college" data-region="Mid-Atlantic/Carolinas" data-state="South Carolina" data-division="D1">
   <div class="card-head">
-    <h3>Wofford College</h3>
+    <h3>Wofford College <span class="div-badge">D1</span></h3>
     <p class="meta">South Carolina &middot; Southern Conference</p>
-    <p class="rank">National rank: Unranked (not in top 25)</p>
+    <p class="rank">National rank: Unranked in D1 (not in top 25)</p>
   </div>
   <div class="badges"><span class="badge pending">Listed, registration not open yet</span></div>
   <dl>
@@ -223,11 +241,11 @@ html{scroll-behavior:smooth}
   </dl>
   
   <div class="btns"><a class="btn" href="https://register.ryzer.com/camp.cfm?sport=7&amp;id=338915" target="_blank" rel="noopener">Camp listing: Jun 19</a><a class="btn secondary" href="https://register.ryzer.com/camp.cfm?sport=7&amp;id=338916" target="_blank" rel="noopener">Camp listing: Jul 17</a></div>
-</article><article class="card" id="camp-indiana-university-bloomington" data-region="Midwest" data-state="Indiana">
+</article><article class="card" id="camp-indiana-university-bloomington" data-region="Midwest" data-state="Indiana" data-division="D1">
   <div class="card-head">
-    <h3>Indiana University Bloomington</h3>
+    <h3>Indiana University Bloomington <span class="div-badge">D1</span></h3>
     <p class="meta">Indiana &middot; Big Ten Conference</p>
-    <p class="rank ranked">National rank: #3</p>
+    <p class="rank ranked">National rank: D1 #3</p>
   </div>
   <div class="badges"><span class="badge open">Registration open</span></div>
   <dl>
@@ -237,11 +255,25 @@ html{scroll-behavior:smooth}
   </dl>
   
   <div class="btns"><a class="btn" href="https://indianasoccercamp.com/service/overnight-session-1/" target="_blank" rel="noopener">Register: Jul 1–4</a><a class="btn secondary" href="https://indianasoccercamp.com/service/overnight-session-2/" target="_blank" rel="noopener">Register: Jul 8–11</a></div>
-</article><article class="card" id="camp-united-states-air-force-academy" data-region="Mountain/Texas" data-state="Colorado">
+</article><article class="card" id="camp-fort-lewis-college" data-region="Mountain/Texas" data-state="Colorado" data-division="D2">
   <div class="card-head">
-    <h3>United States Air Force Academy</h3>
+    <h3>Fort Lewis College <span class="div-badge">D2</span></h3>
+    <p class="meta">Colorado &middot; Rocky Mountain Athletic Conference</p>
+    <p class="rank">National rank: Unranked in D2 (not in top 25)</p>
+  </div>
+  <div class="badges"><span class="badge open">Registration open</span></div>
+  <dl>
+    <dt>Dates</dt><dd>Men&#x27;s Soccer High School ID Camp Jul 10-12, 2027</dd>
+    <dt>Price</dt><dd>$450 resident / $280 commuter</dd>
+    <dt>Ages / grades</dt><dd>Boys ages 14-18</dd>
+  </dl>
+  
+  <div class="btns"><a class="btn" href="https://secure.touchnet.net/C20732_ustores/web/product_detail.jsp?PRODUCTID=452" target="_blank" rel="noopener">Register</a></div>
+</article><article class="card" id="camp-united-states-air-force-academy" data-region="Mountain/Texas" data-state="Colorado" data-division="D1">
+  <div class="card-head">
+    <h3>United States Air Force Academy <span class="div-badge">D1</span></h3>
     <p class="meta">Colorado &middot; Mountain West Conference</p>
-    <p class="rank">National rank: Unranked (not in top 25)</p>
+    <p class="rank">National rank: Unranked in D1 (not in top 25)</p>
   </div>
   <div class="badges"><span class="badge open">Registration open</span></div>
   <dl>
@@ -251,11 +283,11 @@ html{scroll-behavior:smooth}
   </dl>
   
   <div class="btns"><a class="btn" href="https://serviceacademysoccercamps.ryzerevents.com/" target="_blank" rel="noopener">Register</a></div>
-</article><article class="card" id="camp-wake-forest-university" data-region="Mid-Atlantic/Carolinas" data-state="North Carolina">
+</article><article class="card" id="camp-wake-forest-university" data-region="Mid-Atlantic/Carolinas" data-state="North Carolina" data-division="D1">
   <div class="card-head">
-    <h3>Wake Forest University</h3>
+    <h3>Wake Forest University <span class="div-badge">D1</span></h3>
     <p class="meta">North Carolina &middot; Atlantic Coast Conference</p>
-    <p class="rank ranked">National rank: #20</p>
+    <p class="rank ranked">National rank: D1 #20</p>
   </div>
   <div class="badges"><span class="badge open">Registration open</span></div>
   <dl>
@@ -265,11 +297,11 @@ html{scroll-behavior:smooth}
   </dl>
   
   <div class="btns"><a class="btn" href="https://wakesoccercamp.com/camps/summer-id-camp-boys-only" target="_blank" rel="noopener">Register</a></div>
-</article><article class="card" id="camp-north-carolina-state-university" data-region="Mid-Atlantic/Carolinas" data-state="North Carolina">
+</article><article class="card" id="camp-north-carolina-state-university" data-region="Mid-Atlantic/Carolinas" data-state="North Carolina" data-division="D1">
   <div class="card-head">
-    <h3>North Carolina State University</h3>
+    <h3>North Carolina State University <span class="div-badge">D1</span></h3>
     <p class="meta">North Carolina &middot; Atlantic Coast Conference</p>
-    <p class="rank">National rank: Unranked (not in top 25)</p>
+    <p class="rank">National rank: Unranked in D1 (not in top 25)</p>
   </div>
   <div class="badges"><span class="badge open">Registration open</span></div>
   <dl>
@@ -279,11 +311,11 @@ html{scroll-behavior:smooth}
   </dl>
   
   <div class="btns"><a class="btn" href="https://portal.campnetwork.com/Register/Register.php?camp_id=397406" target="_blank" rel="noopener">Register</a></div>
-</article><article class="card" id="camp-university-of-south-carolina-upstate" data-region="Mid-Atlantic/Carolinas" data-state="South Carolina">
+</article><article class="card" id="camp-university-of-south-carolina-upstate" data-region="Mid-Atlantic/Carolinas" data-state="South Carolina" data-division="D1">
   <div class="card-head">
-    <h3>University of South Carolina Upstate</h3>
+    <h3>University of South Carolina Upstate <span class="div-badge">D1</span></h3>
     <p class="meta">South Carolina &middot; Big South Conference</p>
-    <p class="rank">National rank: Unranked (not in top 25)</p>
+    <p class="rank">National rank: Unranked in D1 (not in top 25)</p>
   </div>
   <div class="badges"><span class="badge pending">Listed, registration not open yet</span></div>
   <dl>
@@ -299,11 +331,11 @@ html{scroll-behavior:smooth}
 <section data-section="unconfirmed" aria-labelledby="h-unconf">
   <h2 id="h-unconf">Unconfirmed, check the school site</h2>
   <p class="note">These dates appear only on third-party camp-listing sites. The school's own camp site doesn't show them yet.</p>
-  <div class="grid"><article class="card unconf" id="camp-university-of-massachusetts-amherst" data-region="Northeast" data-state="Massachusetts">
+  <div class="grid"><article class="card unconf" id="camp-university-of-massachusetts-amherst" data-region="Northeast" data-state="Massachusetts" data-division="D1">
   <div class="card-head">
-    <h3>University of Massachusetts Amherst</h3>
+    <h3>University of Massachusetts Amherst <span class="div-badge">D1</span></h3>
     <p class="meta">Massachusetts &middot; The Summit League</p>
-    <p class="rank">National rank: Unranked (not in top 25)</p>
+    <p class="rank">National rank: Unranked in D1 (not in top 25)</p>
   </div>
   <div class="badges"><span class="badge warn">Unconfirmed</span></div>
   <dl>
@@ -313,11 +345,11 @@ html{scroll-behavior:smooth}
   </dl>
   <p class="flag">⚠ May overlap MLS NEXT Cup (Jun 5–13, 2027)</p>
   <div class="btns"><a class="btn" href="https://www.masssoccerschool.com/shop/product/716622" target="_blank" rel="noopener">Check school site: Jun 6</a><a class="btn secondary" href="https://www.masssoccerschool.com/shop/product/716623" target="_blank" rel="noopener">Check school site: Jul 18</a><a class="btn secondary" href="https://www.masssoccerschool.com/shop/product/716624" target="_blank" rel="noopener">Check school site: Aug 1</a></div>
-</article><article class="card unconf" id="camp-dartmouth-college" data-region="Northeast" data-state="New Hampshire">
+</article><article class="card unconf" id="camp-dartmouth-college" data-region="Northeast" data-state="New Hampshire" data-division="D1">
   <div class="card-head">
-    <h3>Dartmouth College</h3>
+    <h3>Dartmouth College <span class="div-badge">D1</span></h3>
     <p class="meta">New Hampshire &middot; Ivy League</p>
-    <p class="rank">National rank: Unranked (not in top 25)</p>
+    <p class="rank">National rank: Unranked in D1 (not in top 25)</p>
   </div>
   <div class="badges"><span class="badge warn">Unconfirmed</span></div>
   <dl>
@@ -336,37 +368,37 @@ html{scroll-behavior:smooth}
   <div class="legend-row"><span class="lg"><span class="sw rg-car"></span>Mid-Atlantic/Carolinas</span><span class="lg"><span class="sw rg-ne"></span>Northeast</span><span class="lg"><span class="sw rg-mw"></span>Midwest</span><span class="lg"><span class="sw rg-mtn"></span>Mountain/Texas</span><span class="lg"><span class="sw rg-fl"></span>Florida</span><span class="lg"><span class="sw sw-cup"></span>MLS NEXT Cup</span><span class="lg"><span class="sw sw-conflict"></span>Same days as another camp</span><span class="lg"><span class="sw sw-unconf"></span>Unconfirmed</span></div>
   <div class="weeks"><div class="wk">
   <div class="wk-label"><span class="wk-dates">Jun 5–6</span><span class="wk-sub">weekend</span><span class="wnote conflict">Same days</span></div>
-  <div class="wk-chips"><span class="chip cup">⚽ MLS NEXT Cup · Jun 5–13</span><a class="chip rg-mw conflict cupclash" href="#camp-missouri-state-university"><span class="chip-name">Missouri State</span><span class="chip-sep">·</span>Jun 5–6<span class="chip-sep">·</span>#16<span class="tag cup-tag">⚠ Cup overlap</span></a><a class="chip rg-car conflict cupclash" href="#camp-university-of-north-carolina-at-asheville"><span class="chip-name">UNC Asheville</span><span class="chip-sep">·</span>Jun 5–6<span class="chip-sep">·</span>Unranked<span class="tag cup-tag">⚠ Cup overlap</span></a><a class="chip rg-fl conflict cupclash" href="#camp-university-of-south-florida"><span class="chip-name">USF</span><span class="chip-sep">·</span>Jun 5–6<span class="chip-sep">·</span>Unranked<span class="tag cup-tag">⚠ Cup overlap</span></a><a class="chip rg-ne unconf" href="#camp-university-of-massachusetts-amherst"><span class="chip-name">UMass</span><span class="chip-sep">·</span>Jun 6<span class="chip-sep">·</span>Unranked<span class="tag">unconfirmed</span></a></div>
+  <div class="wk-chips"><span class="chip cup">⚽ MLS NEXT Cup · Jun 5–13</span><a class="chip rg-mw conflict cupclash" href="#camp-missouri-state-university"><span class="chip-name">Missouri State</span><span class="tag div">D1</span><span class="chip-sep">·</span>Jun 5–6<span class="chip-sep">·</span>D1 #16<span class="tag cup-tag">⚠ Cup overlap</span></a><a class="chip rg-car conflict cupclash" href="#camp-university-of-north-carolina-at-asheville"><span class="chip-name">UNC Asheville</span><span class="tag div">D1</span><span class="chip-sep">·</span>Jun 5–6<span class="chip-sep">·</span>Unranked<span class="tag cup-tag">⚠ Cup overlap</span></a><a class="chip rg-fl conflict cupclash" href="#camp-university-of-south-florida"><span class="chip-name">USF</span><span class="tag div">D1</span><span class="chip-sep">·</span>Jun 5–6<span class="chip-sep">·</span>Unranked<span class="tag cup-tag">⚠ Cup overlap</span></a><a class="chip rg-ne unconf" href="#camp-university-of-massachusetts-amherst"><span class="chip-name">UMass</span><span class="tag div">D1</span><span class="chip-sep">·</span>Jun 6<span class="chip-sep">·</span>Unranked<span class="tag">unconfirmed</span></a></div>
 </div><div class="wk">
   <div class="wk-label"><span class="wk-dates">Jun 12–13</span><span class="wk-sub">weekend</span><span class="wnote conflict">Same days</span></div>
-  <div class="wk-chips"><span class="chip cup">⚽ MLS NEXT Cup · Jun 5–13</span><a class="chip rg-mw conflict cupclash" href="#camp-university-of-dayton"><span class="chip-name">Dayton</span><span class="chip-sep">·</span>Jun 12–13<span class="chip-sep">·</span>Unranked<span class="tag cup-tag">⚠ Cup overlap</span></a><a class="chip rg-car conflict cupclash" href="#camp-george-mason-university"><span class="chip-name">George Mason</span><span class="chip-sep">·</span>Jun 12–13<span class="chip-sep">·</span>Unranked<span class="tag cup-tag">⚠ Cup overlap</span></a></div>
+  <div class="wk-chips"><span class="chip cup">⚽ MLS NEXT Cup · Jun 5–13</span><a class="chip rg-fl conflict cupclash" href="#camp-florida-southern-college"><span class="chip-name">Florida Southern</span><span class="tag div">D2</span><span class="chip-sep">·</span>Jun 12<span class="chip-sep">·</span>Unranked<span class="tag cup-tag">⚠ Cup overlap</span></a><a class="chip rg-mw conflict cupclash" href="#camp-university-of-dayton"><span class="chip-name">Dayton</span><span class="tag div">D1</span><span class="chip-sep">·</span>Jun 12–13<span class="chip-sep">·</span>Unranked<span class="tag cup-tag">⚠ Cup overlap</span></a><a class="chip rg-car conflict cupclash" href="#camp-george-mason-university"><span class="chip-name">George Mason</span><span class="tag div">D1</span><span class="chip-sep">·</span>Jun 12–13<span class="chip-sep">·</span>Unranked<span class="tag cup-tag">⚠ Cup overlap</span></a></div>
 </div><div class="wk">
   <div class="wk-label"><span class="wk-dates">Jun 19–20</span><span class="wk-sub">weekend</span></div>
-  <div class="wk-chips"><a class="chip rg-car" href="#camp-wofford-college"><span class="chip-name">Wofford</span><span class="chip-sep">·</span>Jun 19<span class="chip-sep">·</span>Unranked</a></div>
+  <div class="wk-chips"><a class="chip rg-car" href="#camp-wofford-college"><span class="chip-name">Wofford</span><span class="tag div">D1</span><span class="chip-sep">·</span>Jun 19<span class="chip-sep">·</span>Unranked</a></div>
 </div><div class="wk">
   <div class="wk-label"><span class="wk-dates">Jun 26–27</span><span class="wk-sub">weekend</span></div>
   <div class="wk-chips"><span class="empty">No posted camps</span></div>
 </div><div class="wk">
   <div class="wk-label"><span class="wk-dates">Jul 3–4</span><span class="wk-sub">weekend</span></div>
-  <div class="wk-chips"><a class="chip rg-mw" href="#camp-indiana-university-bloomington"><span class="chip-name">Indiana</span><span class="chip-sep">·</span>Jul 1–4<span class="chip-sep">·</span>#3</a></div>
+  <div class="wk-chips"><a class="chip rg-mw" href="#camp-indiana-university-bloomington"><span class="chip-name">Indiana</span><span class="tag div">D1</span><span class="chip-sep">·</span>Jul 1–4<span class="chip-sep">·</span>D1 #3</a></div>
 </div><div class="wk">
   <div class="wk-label"><span class="wk-dates">Jul 10–11</span><span class="wk-sub">weekend</span><span class="wnote conflict">Same days</span></div>
-  <div class="wk-chips"><a class="chip rg-ne unconf" href="#camp-dartmouth-college"><span class="chip-name">Dartmouth</span><span class="chip-sep">·</span>Jul 6–8<span class="chip-sep">·</span>Unranked<span class="tag">unconfirmed</span></a><a class="chip rg-mw conflict" href="#camp-indiana-university-bloomington"><span class="chip-name">Indiana</span><span class="chip-sep">·</span>Jul 8–11<span class="chip-sep">·</span>#3</a><a class="chip rg-car conflict" href="#camp-george-mason-university"><span class="chip-name">George Mason</span><span class="chip-sep">·</span>Jul 9–10<span class="chip-sep">·</span>Unranked</a></div>
+  <div class="wk-chips"><a class="chip rg-ne unconf" href="#camp-dartmouth-college"><span class="chip-name">Dartmouth</span><span class="tag div">D1</span><span class="chip-sep">·</span>Jul 6–8<span class="chip-sep">·</span>Unranked<span class="tag">unconfirmed</span></a><a class="chip rg-mw conflict" href="#camp-indiana-university-bloomington"><span class="chip-name">Indiana</span><span class="tag div">D1</span><span class="chip-sep">·</span>Jul 8–11<span class="chip-sep">·</span>D1 #3</a><a class="chip rg-car conflict" href="#camp-george-mason-university"><span class="chip-name">George Mason</span><span class="tag div">D1</span><span class="chip-sep">·</span>Jul 9–10<span class="chip-sep">·</span>Unranked</a><a class="chip rg-mtn conflict" href="#camp-fort-lewis-college"><span class="chip-name">Fort Lewis</span><span class="tag div">D2</span><span class="chip-sep">·</span>Jul 10–12<span class="chip-sep">·</span>Unranked</a></div>
 </div><div class="wk">
   <div class="wk-label"><span class="wk-dates">Jul 17–18</span><span class="wk-sub">weekend</span><span class="wnote conflict">Same days</span></div>
-  <div class="wk-chips"><a class="chip rg-car conflict" href="#camp-wofford-college"><span class="chip-name">Wofford</span><span class="chip-sep">·</span>Jul 17<span class="chip-sep">·</span>Unranked</a><a class="chip rg-mtn conflict" href="#camp-united-states-air-force-academy"><span class="chip-name">Air Force</span><span class="chip-sep">·</span>Jul 17–18<span class="chip-sep">·</span>Unranked</a><a class="chip rg-mw conflict" href="#camp-university-of-dayton"><span class="chip-name">Dayton</span><span class="chip-sep">·</span>Jul 17–18<span class="chip-sep">·</span>Unranked</a><a class="chip rg-car conflict" href="#camp-wake-forest-university"><span class="chip-name">Wake Forest</span><span class="chip-sep">·</span>Jul 17–18<span class="chip-sep">·</span>#20</a><a class="chip rg-ne unconf" href="#camp-university-of-massachusetts-amherst"><span class="chip-name">UMass</span><span class="chip-sep">·</span>Jul 18<span class="chip-sep">·</span>Unranked<span class="tag">unconfirmed</span></a></div>
+  <div class="wk-chips"><a class="chip rg-mtn" href="#camp-fort-lewis-college"><span class="chip-name">Fort Lewis</span><span class="tag div">D2</span><span class="chip-sep">·</span>Jul 10–12<span class="chip-sep">·</span>Unranked</a><a class="chip rg-car conflict" href="#camp-wofford-college"><span class="chip-name">Wofford</span><span class="tag div">D1</span><span class="chip-sep">·</span>Jul 17<span class="chip-sep">·</span>Unranked</a><a class="chip rg-mtn conflict" href="#camp-united-states-air-force-academy"><span class="chip-name">Air Force</span><span class="tag div">D1</span><span class="chip-sep">·</span>Jul 17–18<span class="chip-sep">·</span>Unranked</a><a class="chip rg-mw conflict" href="#camp-university-of-dayton"><span class="chip-name">Dayton</span><span class="tag div">D1</span><span class="chip-sep">·</span>Jul 17–18<span class="chip-sep">·</span>Unranked</a><a class="chip rg-car conflict" href="#camp-wake-forest-university"><span class="chip-name">Wake Forest</span><span class="tag div">D1</span><span class="chip-sep">·</span>Jul 17–18<span class="chip-sep">·</span>D1 #20</a><a class="chip rg-ne unconf" href="#camp-university-of-massachusetts-amherst"><span class="chip-name">UMass</span><span class="tag div">D1</span><span class="chip-sep">·</span>Jul 18<span class="chip-sep">·</span>Unranked<span class="tag">unconfirmed</span></a></div>
 </div><div class="wk">
   <div class="wk-label"><span class="wk-dates">Jul 24–25</span><span class="wk-sub">weekend</span><span class="wnote conflict">Same days</span></div>
-  <div class="wk-chips"><a class="chip rg-car conflict" href="#camp-university-of-north-carolina-at-asheville"><span class="chip-name">UNC Asheville</span><span class="chip-sep">·</span>Jul 24<span class="chip-sep">·</span>Unranked</a><a class="chip rg-car conflict" href="#camp-north-carolina-state-university"><span class="chip-name">NC State</span><span class="chip-sep">·</span>Jul 24–25<span class="chip-sep">·</span>Unranked</a><a class="chip rg-fl conflict" href="#camp-university-of-south-florida"><span class="chip-name">USF</span><span class="chip-sep">·</span>Jul 24–25<span class="chip-sep">·</span>Unranked</a><a class="chip rg-mw conflict" href="#camp-university-of-dayton"><span class="chip-name">Dayton</span><span class="chip-sep">·</span>Jul 25<span class="chip-sep">·</span>Unranked</a></div>
+  <div class="wk-chips"><a class="chip rg-fl conflict" href="#camp-florida-southern-college"><span class="chip-name">Florida Southern</span><span class="tag div">D2</span><span class="chip-sep">·</span>Jul 24<span class="chip-sep">·</span>Unranked</a><a class="chip rg-car conflict" href="#camp-university-of-north-carolina-at-asheville"><span class="chip-name">UNC Asheville</span><span class="tag div">D1</span><span class="chip-sep">·</span>Jul 24<span class="chip-sep">·</span>Unranked</a><a class="chip rg-car conflict" href="#camp-north-carolina-state-university"><span class="chip-name">NC State</span><span class="tag div">D1</span><span class="chip-sep">·</span>Jul 24–25<span class="chip-sep">·</span>Unranked</a><a class="chip rg-fl conflict" href="#camp-university-of-south-florida"><span class="chip-name">USF</span><span class="tag div">D1</span><span class="chip-sep">·</span>Jul 24–25<span class="chip-sep">·</span>Unranked</a><a class="chip rg-mw conflict" href="#camp-university-of-dayton"><span class="chip-name">Dayton</span><span class="tag div">D1</span><span class="chip-sep">·</span>Jul 25<span class="chip-sep">·</span>Unranked</a></div>
 </div><div class="wk">
   <div class="wk-label"><span class="wk-dates">Jul 31–Aug 1</span><span class="wk-sub">weekend</span><span class="wnote conflict">Same days</span></div>
-  <div class="wk-chips"><a class="chip rg-car conflict" href="#camp-george-mason-university"><span class="chip-name">George Mason</span><span class="chip-sep">·</span>Jul 30–31<span class="chip-sep">·</span>Unranked</a><a class="chip rg-car conflict" href="#camp-university-of-south-carolina-upstate"><span class="chip-name">USC Upstate</span><span class="chip-sep">·</span>Jul 31<span class="chip-sep">·</span>Unranked</a><a class="chip rg-ne unconf" href="#camp-university-of-massachusetts-amherst"><span class="chip-name">UMass</span><span class="chip-sep">·</span>Aug 1<span class="chip-sep">·</span>Unranked<span class="tag">unconfirmed</span></a></div>
+  <div class="wk-chips"><a class="chip rg-car conflict" href="#camp-george-mason-university"><span class="chip-name">George Mason</span><span class="tag div">D1</span><span class="chip-sep">·</span>Jul 30–31<span class="chip-sep">·</span>Unranked</a><a class="chip rg-car conflict" href="#camp-university-of-south-carolina-upstate"><span class="chip-name">USC Upstate</span><span class="tag div">D1</span><span class="chip-sep">·</span>Jul 31<span class="chip-sep">·</span>Unranked</a><a class="chip rg-ne unconf" href="#camp-university-of-massachusetts-amherst"><span class="chip-name">UMass</span><span class="tag div">D1</span><span class="chip-sep">·</span>Aug 1<span class="chip-sep">·</span>Unranked<span class="tag">unconfirmed</span></a></div>
 </div></div>
 </section>
 
   <details>
-    <summary>200 D1 men's programs haven't posted summer 2027 dates yet</summary>
-    <ul class="notposted"><li>American University</li><li>Bellarmine University</li><li>Belmont University</li><li>Binghamton University</li><li>Boston College</li><li>Boston University</li><li>Bowling Green State University</li><li>Bradley University</li><li>Brown University</li><li>Bryant University</li><li>Bucknell University</li><li>Butler University</li><li>California Baptist University</li><li>California Polytechnic State University, San Luis Obispo</li><li>California State University, Bakersfield</li><li>California State University, Fullerton</li><li>California State University, Northridge</li><li>California State University, Sacramento</li><li>Campbell University</li><li>Canisius University</li><li>Central Connecticut State University</li><li>Chicago State University</li><li>Clemson University</li><li>Cleveland State University</li><li>Coastal Carolina University</li><li>Colgate University</li><li>College of Charleston</li><li>College of the Holy Cross</li><li>College of William &amp; Mary</li><li>Columbia University</li><li>Cornell University</li><li>Creighton University</li><li>Davidson College</li><li>DePaul University</li><li>Drake University</li><li>Drexel University</li><li>Duke University</li><li>Duquesne University</li><li>East Tennessee State University</li><li>Eastern Illinois University</li><li>Elon University</li><li>Fairfield University</li><li>Fairleigh Dickinson University</li><li>Florida Atlantic University</li><li>Florida Gulf Coast University</li><li>Florida International University</li><li>Fordham University</li><li>Furman University</li><li>Gardner–Webb University</li><li>George Washington University</li><li>Georgetown University</li><li>Georgia Southern University</li><li>Georgia State University</li><li>Gonzaga University</li><li>Grand Canyon University</li><li>Harvard University</li><li>High Point University</li><li>Hofstra University</li><li>Houston Christian University</li><li>Howard University</li><li>Indiana University Indianapolis</li><li>Iona University</li><li>Jacksonville University</li><li>James Madison University</li><li>La Salle University</li><li>Lafayette College</li><li>Le Moyne College</li><li>Lehigh University</li><li>Liberty University</li><li>Lindenwood University</li><li>Lipscomb University</li><li>Long Island University</li><li>Longwood University</li><li>Loyola Marymount University</li><li>Loyola University Chicago</li><li>Loyola University Maryland</li><li>Manhattan University</li><li>Marist University</li><li>Marquette University</li><li>Marshall University</li><li>Mercer University</li><li>Mercyhurst University</li><li>Merrimack College</li><li>Michigan State University</li><li>Monmouth University</li><li>Mount St. Mary&#x27;s University</li><li>New Jersey Institute of Technology</li><li>Niagara University</li><li>Northeastern University</li><li>Northern Illinois University</li><li>Northern Kentucky University</li><li>Northwestern University</li><li>Oakland University</li><li>Ohio State University</li><li>Old Dominion University</li><li>Oral Roberts University</li><li>Oregon State University</li><li>Pennsylvania State University</li><li>Presbyterian College</li><li>Princeton University</li><li>Providence College</li><li>Purdue University Fort Wayne</li><li>Queens University of Charlotte</li><li>Quinnipiac University</li><li>Radford University</li><li>Rider University</li><li>Robert Morris University</li><li>Rutgers University–New Brunswick</li><li>Sacred Heart University</li><li>Saint Joseph&#x27;s University</li><li>Saint Louis University</li><li>Saint Mary&#x27;s College of California</li><li>Saint Peter&#x27;s University</li><li>San Diego State University</li><li>San Jose State University</li><li>Santa Clara University</li><li>Seattle University</li><li>Seton Hall University</li><li>Siena University</li><li>Southern Illinois University Edwardsville</li><li>Southern Methodist University</li><li>St. Bonaventure University</li><li>St. John&#x27;s University</li><li>Stanford University</li><li>Stetson University</li><li>Stonehill College</li><li>Stony Brook University</li><li>Syracuse University</li><li>Temple University</li><li>United States Military Academy</li><li>United States Naval Academy</li><li>University at Albany</li><li>University of Akron</li><li>University of Alabama at Birmingham</li><li>University of California, Berkeley</li><li>University of California, Davis</li><li>University of California, Irvine</li><li>University of California, Los Angeles</li><li>University of California, Riverside</li><li>University of California, San Diego</li><li>University of California, Santa Barbara</li><li>University of Central Arkansas</li><li>University of Central Florida</li><li>University of Connecticut</li><li>University of Delaware</li><li>University of Denver</li><li>University of Detroit Mercy</li><li>University of Evansville</li><li>University of Illinois Chicago</li><li>University of Kentucky</li><li>University of Louisville</li><li>University of Maryland, Baltimore County</li><li>University of Maryland, College Park</li><li>University of Massachusetts Lowell</li><li>University of Memphis</li><li>University of Michigan</li><li>University of Missouri–Kansas City</li><li>University of Nebraska Omaha</li><li>University of Nevada, Las Vegas</li><li>University of New Hampshire</li><li>University of New Haven</li><li>University of North Carolina at Chapel Hill</li><li>University of North Carolina at Charlotte</li><li>University of North Carolina at Greensboro</li><li>University of North Carolina Wilmington</li><li>University of North Florida</li><li>University of Notre Dame</li><li>University of Pennsylvania</li><li>University of Pittsburgh</li><li>University of Portland</li><li>University of Rhode Island</li><li>University of San Diego</li><li>University of San Francisco</li><li>University of South Carolina</li><li>University of Southern Indiana</li><li>University of St. Thomas</li><li>University of Texas Rio Grande Valley</li><li>University of the Incarnate Word</li><li>University of the Pacific</li><li>University of Tulsa</li><li>University of Vermont</li><li>University of Virginia</li><li>University of Washington</li><li>University of West Florida</li><li>University of Wisconsin–Green Bay</li><li>University of Wisconsin–Madison</li><li>University of Wisconsin–Milwaukee</li><li>Utah Tech University</li><li>Utah Valley University</li><li>Villanova University</li><li>Virginia Commonwealth University</li><li>Virginia Military Institute</li><li>Virginia Polytechnic Institute and State University</li><li>West Virginia University</li><li>Western Illinois University</li><li>Western Michigan University</li><li>Winthrop University</li><li>Wright State University</li><li>Xavier University</li><li>Yale University</li></ul>
+    <summary>400 D1 and D2 men's programs haven't posted summer 2027 dates yet</summary>
+    <ul class="notposted"><li>Adams State University (D2)</li><li>Adelphi University (D2)</li><li>American International College (D2)</li><li>American University (D1)</li><li>Anderson University (D2)</li><li>Ashland University (D2)</li><li>Assumption University (D2)</li><li>Auburn University at Montgomery (D2)</li><li>Barry University (D2)</li><li>Barton College (D2)</li><li>Bellarmine University (D1)</li><li>Belmont Abbey College (D2)</li><li>Belmont University (D1)</li><li>Bentley University (D2)</li><li>Binghamton University (D1)</li><li>Biola University (D2)</li><li>Boston College (D1)</li><li>Boston University (D1)</li><li>Bowling Green State University (D1)</li><li>Bradley University (D1)</li><li>Brown University (D1)</li><li>Bryant University (D1)</li><li>Bucknell University (D1)</li><li>Butler University (D1)</li><li>Caldwell University (D2)</li><li>California Baptist University (D1)</li><li>California Polytechnic State University, San Luis Obispo (D1)</li><li>California State Polytechnic University, Humboldt (D2)</li><li>California State Polytechnic University, Pomona (D2)</li><li>California State University, Bakersfield (D1)</li><li>California State University, Chico (D2)</li><li>California State University, Dominguez Hills (D2)</li><li>California State University, East Bay (D2)</li><li>California State University, Fullerton (D1)</li><li>California State University, Los Angeles (D2)</li><li>California State University, Monterey Bay (D2)</li><li>California State University, Northridge (D1)</li><li>California State University, Sacramento (D1)</li><li>California State University, San Bernardino (D2)</li><li>California State University, San Marcos (D2)</li><li>California State University, Stanislaus (D2)</li><li>Campbell University (D1)</li><li>Canisius University (D1)</li><li>Carson–Newman University (D2)</li><li>Catawba College (D2)</li><li>Cedarville University (D2)</li><li>Central Connecticut State University (D1)</li><li>Chaminade University of Honolulu (D2)</li><li>Chestnut Hill College (D2)</li><li>Chicago State University (D1)</li><li>Chowan University (D2)</li><li>Christian Brothers University (D2)</li><li>Clayton State University (D2)</li><li>Clemson University (D1)</li><li>Cleveland State University (D1)</li><li>Coastal Carolina University (D1)</li><li>Coker University (D2)</li><li>Colgate University (D1)</li><li>College of Charleston (D1)</li><li>College of Staten Island (D2)</li><li>College of the Holy Cross (D1)</li><li>College of William &amp; Mary (D1)</li><li>Colorado Christian University (D2)</li><li>Colorado Mesa University (D2)</li><li>Colorado School of Mines (D2)</li><li>Colorado State University–Pueblo (D2)</li><li>Columbia University (D1)</li><li>Commonwealth University-Bloomsburg (D2)</li><li>Commonwealth University-Lock Haven (D2)</li><li>Concord University (D2)</li><li>Concordia University–Irvine (D2)</li><li>Converse University (D2)</li><li>Cornell University (D1)</li><li>Creighton University (D1)</li><li>D&#x27;Youville University (D2)</li><li>Daemen University (D2)</li><li>Dallas Baptist University (D2)</li><li>Davenport University (D2)</li><li>Davidson College (D1)</li><li>Davis &amp; Elkins College (D2)</li><li>Delta State University (D2)</li><li>DePaul University (D1)</li><li>Dominican University New York (D2)</li><li>Dominican University of California (D2)</li><li>Drake University (D1)</li><li>Drexel University (D1)</li><li>Drury University (D2)</li><li>Duke University (D1)</li><li>Duquesne University (D1)</li><li>East Stroudsburg University of Pennsylvania (D2)</li><li>East Tennessee State University (D1)</li><li>Eastern Illinois University (D1)</li><li>Eckerd College (D2)</li><li>Elon University (D1)</li><li>Embry–Riddle Aeronautical University (D2)</li><li>Emmanuel University (D2)</li><li>Emory and Henry University (D2)</li><li>Erskine College (D2)</li><li>Fairfield University (D1)</li><li>Fairleigh Dickinson University (D1)</li><li>Felician University (D2)</li><li>Ferrum College (D2)</li><li>Flagler College (D2)</li><li>Florida Atlantic University (D1)</li><li>Florida Gulf Coast University (D1)</li><li>Florida Institute of Technology (D2)</li><li>Florida International University (D1)</li><li>Fordham University (D1)</li><li>Fort Hays State University (D2)</li><li>Francis Marion University (D2)</li><li>Franklin Pierce University (D2)</li><li>Fresno Pacific University (D2)</li><li>Frostburg State University (D2)</li><li>Furman University (D1)</li><li>Gannon University (D2)</li><li>Gardner–Webb University (D1)</li><li>George Washington University (D1)</li><li>Georgetown University (D1)</li><li>Georgia Southern University (D1)</li><li>Georgia Southwestern State University (D2)</li><li>Georgia State University (D1)</li><li>Georgian Court University (D2)</li><li>Goldey–Beacom College (D2)</li><li>Gonzaga University (D1)</li><li>Grand Canyon University (D1)</li><li>Harding University (D2)</li><li>Harvard University (D1)</li><li>Hawai&#x27;i Pacific University (D2)</li><li>High Point University (D1)</li><li>Hofstra University (D1)</li><li>Holy Family University (D2)</li><li>Houston Christian University (D1)</li><li>Howard University (D1)</li><li>Indiana University Indianapolis (D1)</li><li>Iona University (D1)</li><li>Jacksonville University (D1)</li><li>James Madison University (D1)</li><li>Jessup University (D2)</li><li>Kentucky Wesleyan College (D2)</li><li>King University (D2)</li><li>La Salle University (D1)</li><li>Lafayette College (D1)</li><li>Lake Erie College (D2)</li><li>Lander University (D2)</li><li>Le Moyne College (D1)</li><li>Lee University (D2)</li><li>Lees–McRae College (D2)</li><li>Lehigh University (D1)</li><li>Lenoir–Rhyne University (D2)</li><li>Lewis University (D2)</li><li>Liberty University (D1)</li><li>Lincoln Memorial University (D2)</li><li>Lincoln University (D2)</li><li>Lindenwood University (D1)</li><li>Lipscomb University (D1)</li><li>Long Island University (D1)</li><li>Longwood University (D1)</li><li>Loyola Marymount University (D1)</li><li>Loyola University Chicago (D1)</li><li>Loyola University Maryland (D1)</li><li>Lubbock Christian University (D2)</li><li>Lynn University (D2)</li><li>Malone University (D2)</li><li>Manhattan University (D1)</li><li>Marist University (D1)</li><li>Marquette University (D1)</li><li>Mars Hill University (D2)</li><li>Marshall University (D1)</li><li>Maryville University (D2)</li><li>McKendree University (D2)</li><li>Menlo College (D2)</li><li>Mercer University (D1)</li><li>Mercy University (D2)</li><li>Mercyhurst University (D1)</li><li>Merrimack College (D1)</li><li>Metropolitan State University of Denver (D2)</li><li>Michigan State University (D1)</li><li>Middle Georgia State University (D2)</li><li>Midwestern State University (D2)</li><li>Millersville University of Pennsylvania (D2)</li><li>Mississippi Christian University (D2)</li><li>Missouri University of Science and Technology (D2)</li><li>Molloy University (D2)</li><li>Monmouth University (D1)</li><li>Mount St. Mary&#x27;s University (D1)</li><li>New Jersey Institute of Technology (D1)</li><li>Newberry College (D2)</li><li>Newman University (D2)</li><li>Niagara University (D1)</li><li>North Greenville University (D2)</li><li>Northeastern State University (D2)</li><li>Northeastern University (D1)</li><li>Northern Illinois University (D1)</li><li>Northern Kentucky University (D1)</li><li>Northern Michigan University (D2)</li><li>Northwest Nazarene University (D2)</li><li>Northwestern University (D1)</li><li>Northwood University (D2)</li><li>Nova Southeastern University (D2)</li><li>Oakland University (D1)</li><li>Ohio Dominican University (D2)</li><li>Ohio State University (D1)</li><li>Oklahoma Christian University (D2)</li><li>Old Dominion University (D1)</li><li>Oral Roberts University (D1)</li><li>Oregon State University (D1)</li><li>Ouachita Baptist University (D2)</li><li>Pace University (D2)</li><li>Palm Beach Atlantic University (D2)</li><li>Pennsylvania State University (D1)</li><li>Pennsylvania Western University, California (D2)</li><li>Point Loma Nazarene University (D2)</li><li>Point Park University (D2)</li><li>Post University (D2)</li><li>Presbyterian College (D1)</li><li>Princeton University (D1)</li><li>Providence College (D1)</li><li>Purdue University Fort Wayne (D1)</li><li>Purdue University Northwest (D2)</li><li>Queens College (D2)</li><li>Queens University of Charlotte (D1)</li><li>Quincy University (D2)</li><li>Quinnipiac University (D1)</li><li>Radford University (D1)</li><li>Regis University (D2)</li><li>Rider University (D1)</li><li>Robert Morris University (D1)</li><li>Roberts Wesleyan University (D2)</li><li>Rockhurst University (D2)</li><li>Rogers State University (D2)</li><li>Rollins College (D2)</li><li>Roosevelt University (D2)</li><li>Rutgers University–New Brunswick (D1)</li><li>Sacred Heart University (D1)</li><li>Saginaw Valley State University (D2)</li><li>Saint Anselm College (D2)</li><li>Saint Joseph&#x27;s University (D1)</li><li>Saint Leo University (D2)</li><li>Saint Louis University (D1)</li><li>Saint Martin&#x27;s University (D2)</li><li>Saint Mary&#x27;s College of California (D1)</li><li>Saint Michael&#x27;s College (D2)</li><li>Saint Peter&#x27;s University (D1)</li><li>Salem University (D2)</li><li>San Diego State University (D1)</li><li>San Jose State University (D1)</li><li>Santa Clara University (D1)</li><li>Seattle Pacific University (D2)</li><li>Seattle University (D1)</li><li>Seton Hall University (D1)</li><li>Seton Hill University (D2)</li><li>Shaw University (D2)</li><li>Shawnee State University (D2)</li><li>Shepherd University (D2)</li><li>Shippensburg University of Pennsylvania (D2)</li><li>Shorter University (D2)</li><li>Siena University (D1)</li><li>Simon Fraser University (D2)</li><li>Slippery Rock University of Pennsylvania (D2)</li><li>South Dakota School of Mines and Technology (D2)</li><li>Southern Connecticut State University (D2)</li><li>Southern Illinois University Edwardsville (D1)</li><li>Southern Methodist University (D1)</li><li>Southern Nazarene University (D2)</li><li>Southern New Hampshire University (D2)</li><li>Southern Wesleyan University (D2)</li><li>Southwest Baptist University (D2)</li><li>Spring Hill College (D2)</li><li>St. Bonaventure University (D1)</li><li>St. Cloud State University (D2)</li><li>St. John&#x27;s University (D1)</li><li>St. Mary&#x27;s University (D2)</li><li>St. Thomas Aquinas College (D2)</li><li>Stanford University (D1)</li><li>Stetson University (D1)</li><li>Stonehill College (D1)</li><li>Stony Brook University (D1)</li><li>Sul Ross State University (D2)</li><li>Syracuse University (D1)</li><li>Temple University (D1)</li><li>Texas A&amp;M International University (D2)</li><li>Thomas Jefferson University (D2)</li><li>Thomas More University (D2)</li><li>Tiffin University (D2)</li><li>Trevecca Nazarene University (D2)</li><li>Truman State University (D2)</li><li>Tusculum University (D2)</li><li>Tuskegee University (D2)</li><li>Union University (D2)</li><li>United States Military Academy (D1)</li><li>United States Naval Academy (D1)</li><li>University at Albany (D1)</li><li>University of Akron (D1)</li><li>University of Alabama at Birmingham (D1)</li><li>University of Alabama in Huntsville (D2)</li><li>University of Bridgeport (D2)</li><li>University of California, Berkeley (D1)</li><li>University of California, Davis (D1)</li><li>University of California, Irvine (D1)</li><li>University of California, Los Angeles (D1)</li><li>University of California, Merced (D2)</li><li>University of California, Riverside (D1)</li><li>University of California, San Diego (D1)</li><li>University of California, Santa Barbara (D1)</li><li>University of Central Arkansas (D1)</li><li>University of Central Florida (D1)</li><li>University of Charleston (D2)</li><li>University of Colorado Colorado Springs (D2)</li><li>University of Connecticut (D1)</li><li>University of Delaware (D1)</li><li>University of Denver (D1)</li><li>University of Detroit Mercy (D1)</li><li>University of Evansville (D1)</li><li>University of Findlay (D2)</li><li>University of Hawai&#x27;i at Hilo (D2)</li><li>University of Illinois at Springfield (D2)</li><li>University of Illinois Chicago (D1)</li><li>University of Indianapolis (D2)</li><li>University of Jamestown (D2)</li><li>University of Kentucky (D1)</li><li>University of Louisville (D1)</li><li>University of Maryland, Baltimore County (D1)</li><li>University of Maryland, College Park (D1)</li><li>University of Massachusetts Lowell (D1)</li><li>University of Memphis (D1)</li><li>University of Michigan (D1)</li><li>University of Missouri–Kansas City (D1)</li><li>University of Missouri–St. Louis (D2)</li><li>University of Montevallo (D2)</li><li>University of Mount Olive (D2)</li><li>University of Nebraska Omaha (D1)</li><li>University of Nevada, Las Vegas (D1)</li><li>University of New Hampshire (D1)</li><li>University of New Haven (D1)</li><li>University of North Carolina at Chapel Hill (D1)</li><li>University of North Carolina at Charlotte (D1)</li><li>University of North Carolina at Greensboro (D1)</li><li>University of North Carolina Wilmington (D1)</li><li>University of North Florida (D1)</li><li>University of North Georgia (D2)</li><li>University of Notre Dame (D1)</li><li>University of Pennsylvania (D1)</li><li>University of Pittsburgh (D1)</li><li>University of Pittsburgh at Johnstown (D2)</li><li>University of Portland (D1)</li><li>University of Puerto Rico at Bayamón (D2)</li><li>University of Rhode Island (D1)</li><li>University of San Diego (D1)</li><li>University of San Francisco (D1)</li><li>University of South Carolina (D1)</li><li>University of South Carolina Aiken (D2)</li><li>University of Southern Indiana (D1)</li><li>University of St. Thomas (D1)</li><li>University of Tampa (D2)</li><li>University of Texas at Dallas (D2)</li><li>University of Texas at Tyler (D2)</li><li>University of Texas Rio Grande Valley (D1)</li><li>University of the District of Columbia (D2)</li><li>University of the Incarnate Word (D1)</li><li>University of the Pacific (D1)</li><li>University of Tulsa (D1)</li><li>University of Vermont (D1)</li><li>University of Virginia (D1)</li><li>University of Washington (D1)</li><li>University of West Alabama (D2)</li><li>University of West Florida (D1)</li><li>University of Wisconsin–Green Bay (D1)</li><li>University of Wisconsin–Madison (D1)</li><li>University of Wisconsin–Milwaukee (D1)</li><li>University of Wisconsin–Parkside (D2)</li><li>Upper Iowa University (D2)</li><li>Utah Tech University (D1)</li><li>Utah Valley University (D1)</li><li>Vanguard University (D2)</li><li>Villanova University (D1)</li><li>Virginia Commonwealth University (D1)</li><li>Virginia Military Institute (D1)</li><li>Virginia Polytechnic Institute and State University (D1)</li><li>Virginia State University (D2)</li><li>Walsh University (D2)</li><li>West Chester University (D2)</li><li>West Liberty University (D2)</li><li>West Texas A&amp;M University (D2)</li><li>West Virginia University (D1)</li><li>West Virginia Wesleyan College (D2)</li><li>Western Illinois University (D1)</li><li>Western Michigan University (D1)</li><li>Western Oregon University (D2)</li><li>Western Washington University (D2)</li><li>Westminster University (D2)</li><li>Westmont College (D2)</li><li>Wheeling University (D2)</li><li>William Jewell College (D2)</li><li>Wilmington University (D2)</li><li>Wingate University (D2)</li><li>Winthrop University (D1)</li><li>Wright State University (D1)</li><li>Xavier University (D1)</li><li>Yale University (D1)</li><li>Young Harris College (D2)</li></ul>
   </details>
 </main>
 <footer>
@@ -376,19 +408,19 @@ html{scroll-behavior:smooth}
 </footer>
 <script>
 (function(){
- var r=document.getElementById('f-region'),s=document.getElementById('f-state'),c=document.getElementById('count');
+ var r=document.getElementById('f-region'),s=document.getElementById('f-state'),dv=document.getElementById('f-div'),c=document.getElementById('count');
  function apply(){
-  var rv=r.value,sv=s.value,shown=0,total=0;
+  var rv=r.value,sv=s.value,dvv=dv.value,shown=0,total=0;
   document.querySelectorAll('.card').forEach(function(el){
    total++;
-   var ok=(!rv||el.dataset.region===rv)&&(!sv||el.dataset.state===sv);
+   var ok=(!rv||el.dataset.region===rv)&&(!sv||el.dataset.state===sv)&&(!dvv||el.dataset.division===dvv);
    el.hidden=!ok; if(ok) shown++;
   });
   document.querySelectorAll('section[data-section]').forEach(function(sec){
    var any=[].some.call(sec.querySelectorAll('.card'),function(el){return !el.hidden});
    sec.hidden=!any;
   });
-  c.textContent=(rv||sv)?('Showing '+shown+' of '+total+' listed camps'):(total+' listed camps');
+  c.textContent=(rv||sv||dvv)?('Showing '+shown+' of '+total+' listed camps'):(total+' listed camps');
  }
  r.addEventListener('change',function(){
   // keep state list consistent with region
@@ -399,6 +431,7 @@ html{scroll-behavior:smooth}
   apply();
  });
  s.addEventListener('change',apply);
+ dv.addEventListener('change',apply);
  apply();
 })();
 </script>
