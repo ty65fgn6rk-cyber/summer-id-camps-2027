@@ -114,6 +114,15 @@ html{scroll-behavior:smooth}
  .filter-row{grid-template-columns:240px 240px 240px}
 }
 @media (min-width:1040px){.grid{grid-template-columns:1fr 1fr 1fr}.notposted{columns:3}}
+
+.winter .wcard{background:var(--card);border:1px solid var(--line);border-left:5px solid #3b5b8a;border-radius:14px;padding:16px;box-shadow:0 1px 2px rgba(0,0,0,.04);display:flex;flex-direction:column}
+.winter .wcard h3{font-size:1.15rem;margin:0}
+.note.small{font-size:.86rem;margin:4px 0 6px}
+.coll-h{font-weight:700;color:var(--muted);font-size:.92rem;margin:8px 0 4px}
+.colleges{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:6px}
+.colleges li{background:#f4f6f5;border:1px solid var(--line);border-radius:8px;padding:3px 8px;font-size:.9rem}
+.crank{font-size:.78rem;font-weight:700;color:var(--muted);margin-left:4px}
+.crank.ranked{color:#0b3d6b}
 </style>
 </head>
 <body>
@@ -128,6 +137,27 @@ html{scroll-behavior:smooth}
   </div>
 </header>
 <main class="wrap">
+
+  <section class="winter" aria-labelledby="h-winter">
+  <h2 id="h-winter">Upcoming winter camps</h2>
+  <p class="note">Winter and holiday ID camps coming up before summer 2027. Not part of the summer list or the summer timeline below.</p>
+  <div class="grid"><article class="wcard">
+  <div class="card-head"><h3>Totally About It ID Camp: Florida</h3></div>
+  <div class="badges"><span class="badge open">Registration open</span></div>
+  <dl><dt>Dates</dt><dd>Mon Dec 21 - Tue Dec 22, 2026 (two days)</dd><dt>Time</dt><dd>Check-in 8:30 AM; training from 9:30 AM; afternoon ID matches to about 3:30 PM (Florida page schedule)</dd><dt>Venue</dt><dd>Kelly Road Soccer Complex, 10750 Kelly Rd, Fort Myers, FL 33908</dd><dt>Price</dt><dd>$525 two-day (field players and goalkeepers); $295 single day. $350 non-refundable deposit holds a two-day spot ($180 for single day). Optional cancellation insurance: $45 injury / $95 any reason.</dd><dt>Ages / grades</dt><dd>Boys, entering 8th through 12th grade (ages 13-18)</dd></dl>
+  
+  <p class="coll-h">Host universities</p><ul class="colleges"><li>Notre Dame <span class="crank">Unranked in D1</span></li><li>Wake Forest <span class="crank ranked">D1 #20</span></li><li>South Florida <span class="crank">Unranked in D1</span></li></ul><p class="coll-h">Other colleges listed</p><ul class="colleges"><li>Clemson <span class="crank ranked">D1 #5</span></li><li>Washington <span class="crank ranked">D1 #11</span></li><li>Columbia <span class="crank">Unranked in D1</span></li><li>Dartmouth <span class="crank">Unranked in D1</span></li><li>Tampa <span class="crank">Unranked in D2</span></li><li>Claremont-Mudd-Scripps <span class="crank">D3</span></li><li>New College of Florida <span class="crank">NAIA</span></li><li>Florida National University <span class="crank">NAIA</span></li><li>Webber International <span class="crank">NAIA</span></li></ul><p class="note small">Colleges listed on the camp&#x27;s Florida page (subject to change).</p>
+  <div class="btns"><a class="btn" href="https://portal.campnetwork.com/Register/Register.php?camp_id=397320" target="_blank" rel="noopener">Register</a><a class="btn secondary" href="https://www.totallyaboutit.com/florida.html" target="_blank" rel="noopener">Camp details</a></div>
+</article><article class="wcard">
+  <div class="card-head"><h3>Wake Forest Winter ID Camp (Boys Only)</h3></div>
+  <div class="badges"><span class="badge open">Registration open</span></div>
+  <dl><dt>Dates</dt><dd>Sun Jan 17, 2027 (one day)</dd><dt>Time</dt><dd>9:00 AM - 4:00 PM (check-in 9:00-9:30 AM)</dd><dt>Venue</dt><dd>W. Dennie Spry Soccer Stadium, Wake Forest University, 1834 Wake Forest Rd, Winston-Salem, NC 27106</dd><dt>Price</dt><dd>$205 (field players and goalkeepers)</dd><dt>Ages / grades</dt><dd>High school ages only (idcampfinder lists grades 9-12)</dd></dl>
+  
+  <p class="coll-h">Host</p><ul class="colleges"><li>Wake Forest <span class="crank ranked">D1 #20</span></li></ul><p class="note small">Event page lists Wake Forest, with more schools to come.</p>
+  <div class="btns"><a class="btn" href="https://wakesoccercamp.com/camps/winter-id-camp-boys-only" target="_blank" rel="noopener">Register</a></div>
+</article></div>
+</section>
+
   <div class="filters" role="search" aria-label="Filter camps">
     <div class="filter-row">
       <div><label for="f-div">Division</label>
