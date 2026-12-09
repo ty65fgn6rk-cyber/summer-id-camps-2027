@@ -54,6 +54,56 @@ summary{cursor:pointer;font-weight:700}
 .notposted li{break-inside:avoid;margin:2px 0}
 footer{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--muted);font-size:.92rem}
 .legend{font-size:.92rem;color:var(--muted);margin:4px 0 0}
+
+html{scroll-behavior:smooth}
+.card{scroll-margin-top:12px}
+.jump{margin:10px 0 0}
+.jump a{display:inline-block;color:#fff;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.6);border-radius:999px;padding:7px 14px;font-weight:700;text-decoration:none;font-size:.95rem}
+.glance{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:18px}
+.glance h2{margin:0 0 4px}
+.legend-row{display:flex;flex-wrap:wrap;gap:6px 14px;margin:8px 0 12px;font-size:.86rem;color:var(--muted)}
+.lg{display:inline-flex;align-items:center;gap:6px}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;border:2px solid transparent}
+.weeks{display:flex;flex-direction:column}
+.wk{display:grid;grid-template-columns:1fr;gap:6px;padding:10px 0;border-top:1px solid var(--line)}
+.wk-label{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px}
+.wk-dates{font-weight:800;font-size:1rem}
+.wk-sub{font-size:.78rem;color:var(--muted)}
+.wnote{font-size:.78rem;font-weight:700;border-radius:999px;padding:1px 8px}
+.wnote.conflict{background:#fde8e4;color:#8a1f12}
+.wnote.light{background:#eef1f0;color:#45554d}
+.wk-chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px;padding:6px 10px;border-radius:8px;border:2px solid transparent;font-size:.9rem;text-decoration:none;color:var(--ink);line-height:1.3}
+.chip-name{font-weight:700;white-space:nowrap}
+.chip .tag{white-space:nowrap}
+.chip-sep{color:#5b6b63}
+.chip.conflict{border-color:#c0392b}
+.tag{font-size:.72rem;font-weight:700;border-radius:4px;padding:0 5px;background:#fff;color:#8a1f12;border:1px solid #e2a79f}
+.chip.unconf{border-style:dashed;border-color:#8a9aa3;opacity:.85;color:#3d4a52}
+.chip.cup{background:#3b3f4a;color:#fff;font-weight:700;border-color:#3b3f4a}
+.empty{color:#7a8a82;font-size:.9rem;font-style:italic}
+.rg-car{background:#dcebf7;border-color:#b9d3ea}
+.rg-ne{background:#e7e2f5;border-color:#cbc2e8}
+.rg-mw{background:#dcefe3;border-color:#b9dcc7}
+.rg-west{background:#fbe6d4;border-color:#f0cba9}
+.rg-mtn{background:#f8efcf;border-color:#e8d9a0}
+.rg-fl{background:#f9dfe6;border-color:#edbccb}
+.rg-other{background:#eceff1;border-color:#cfd8dc}
+.chip.conflict{border-color:#c0392b}
+.sw.rg-car{background:#dcebf7;border-color:#8fb6d8}.sw.rg-ne{background:#e7e2f5;border-color:#a99bd6}
+.sw.rg-mw{background:#dcefe3;border-color:#8cc3a2}.sw.rg-west{background:#fbe6d4;border-color:#e0a877}
+.sw.rg-mtn{background:#f8efcf;border-color:#d3bd6a}.sw.rg-fl{background:#f9dfe6;border-color:#dd93a8}
+.sw-cup{background:#3b3f4a;border-color:#3b3f4a}
+.sw-conflict{background:#fff;border-color:#c0392b}
+.sw-unconf{background:#fff;border:2px dashed #8a9aa3}
+.chip:focus-visible,.jump a:focus-visible{outline:3px solid #f2a900;outline-offset:2px}
+@media (min-width:700px){
+ .wk{grid-template-columns:190px 1fr;gap:12px;align-items:start}
+}
+@media (max-width:420px){
+ .wk-chips{flex-direction:column;align-items:stretch}
+ .chip{width:100%}
+}
 @media (min-width:700px){
  .grid{grid-template-columns:1fr 1fr}
  h1{font-size:1.9rem}
@@ -70,6 +120,7 @@ footer{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--muted);f
     <p class="updated">Last updated: December 9, 2026 (Eastern)</p>
     <p class="updated"><strong>Next update: Monday, December 14, 2026, around 9 AM Eastern</strong></p>
     <p class="summary">11 D1 programs have posted summer 2027 ID camp dates, plus 2 unconfirmed (out of 213 D1 men&#x27;s programs checked).</p>
+    <p class="jump"><a href="#glance">See which camps overlap ↓</a></p>
   </div>
 </header>
 <main class="wrap">
@@ -83,11 +134,45 @@ footer{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--muted);f
     <p id="count" aria-live="polite"></p>
   </div>
 
+  <section id="glance" class="glance" aria-labelledby="h-glance">
+  <h2 id="h-glance">Summer at a glance</h2>
+  <p class="note">One row per week (Monday–Sunday), labeled by its weekend. Tap a camp to jump to its details.</p>
+  <div class="legend-row"><span class="lg"><span class="sw rg-car"></span>Mid-Atlantic/Carolinas</span><span class="lg"><span class="sw rg-ne"></span>Northeast</span><span class="lg"><span class="sw rg-mw"></span>Midwest</span><span class="lg"><span class="sw rg-mtn"></span>Mountain/Texas</span><span class="lg"><span class="sw rg-fl"></span>Florida</span><span class="lg"><span class="sw sw-cup"></span>MLS NEXT Cup</span><span class="lg"><span class="sw sw-conflict"></span>Same days as another camp</span><span class="lg"><span class="sw sw-unconf"></span>Unconfirmed</span></div>
+  <div class="weeks"><div class="wk">
+  <div class="wk-label"><span class="wk-dates">Jun 5–6</span><span class="wk-sub">weekend</span><span class="wnote conflict">Same days</span></div>
+  <div class="wk-chips"><span class="chip cup">⚽ MLS NEXT Cup · Jun 5–13</span><a class="chip rg-mw conflict cupclash" href="#camp-missouri-state-university"><span class="chip-name">Missouri State</span><span class="chip-sep">·</span>Jun 5–6<span class="chip-sep">·</span>#16<span class="tag cup-tag">⚠ Cup overlap</span></a><a class="chip rg-car conflict cupclash" href="#camp-university-of-north-carolina-at-asheville"><span class="chip-name">UNC Asheville</span><span class="chip-sep">·</span>Jun 5–6<span class="chip-sep">·</span>Unranked<span class="tag cup-tag">⚠ Cup overlap</span></a><a class="chip rg-fl conflict cupclash" href="#camp-university-of-south-florida"><span class="chip-name">USF</span><span class="chip-sep">·</span>Jun 5–6<span class="chip-sep">·</span>Unranked<span class="tag cup-tag">⚠ Cup overlap</span></a><a class="chip rg-ne unconf" href="#camp-university-of-massachusetts-amherst"><span class="chip-name">UMass</span><span class="chip-sep">·</span>Jun 6<span class="chip-sep">·</span>Unranked<span class="tag">unconfirmed</span></a></div>
+</div><div class="wk">
+  <div class="wk-label"><span class="wk-dates">Jun 12–13</span><span class="wk-sub">weekend</span><span class="wnote conflict">Same days</span></div>
+  <div class="wk-chips"><span class="chip cup">⚽ MLS NEXT Cup · Jun 5–13</span><a class="chip rg-mw conflict cupclash" href="#camp-university-of-dayton"><span class="chip-name">Dayton</span><span class="chip-sep">·</span>Jun 12–13<span class="chip-sep">·</span>Unranked<span class="tag cup-tag">⚠ Cup overlap</span></a><a class="chip rg-car conflict cupclash" href="#camp-george-mason-university"><span class="chip-name">George Mason</span><span class="chip-sep">·</span>Jun 12–13<span class="chip-sep">·</span>Unranked<span class="tag cup-tag">⚠ Cup overlap</span></a></div>
+</div><div class="wk">
+  <div class="wk-label"><span class="wk-dates">Jun 19–20</span><span class="wk-sub">weekend</span></div>
+  <div class="wk-chips"><a class="chip rg-car" href="#camp-wofford-college"><span class="chip-name">Wofford</span><span class="chip-sep">·</span>Jun 19<span class="chip-sep">·</span>Unranked</a></div>
+</div><div class="wk">
+  <div class="wk-label"><span class="wk-dates">Jun 26–27</span><span class="wk-sub">weekend</span></div>
+  <div class="wk-chips"><span class="empty">No posted camps</span></div>
+</div><div class="wk">
+  <div class="wk-label"><span class="wk-dates">Jul 3–4</span><span class="wk-sub">weekend</span></div>
+  <div class="wk-chips"><a class="chip rg-mw" href="#camp-indiana-university-bloomington"><span class="chip-name">Indiana</span><span class="chip-sep">·</span>Jul 1–4<span class="chip-sep">·</span>#3</a></div>
+</div><div class="wk">
+  <div class="wk-label"><span class="wk-dates">Jul 10–11</span><span class="wk-sub">weekend</span><span class="wnote conflict">Same days</span></div>
+  <div class="wk-chips"><a class="chip rg-ne unconf" href="#camp-dartmouth-college"><span class="chip-name">Dartmouth</span><span class="chip-sep">·</span>Jul 6–8<span class="chip-sep">·</span>Unranked<span class="tag">unconfirmed</span></a><a class="chip rg-mw conflict" href="#camp-indiana-university-bloomington"><span class="chip-name">Indiana</span><span class="chip-sep">·</span>Jul 8–11<span class="chip-sep">·</span>#3</a><a class="chip rg-car conflict" href="#camp-george-mason-university"><span class="chip-name">George Mason</span><span class="chip-sep">·</span>Jul 9–10<span class="chip-sep">·</span>Unranked</a></div>
+</div><div class="wk">
+  <div class="wk-label"><span class="wk-dates">Jul 17–18</span><span class="wk-sub">weekend</span><span class="wnote conflict">Same days</span></div>
+  <div class="wk-chips"><a class="chip rg-car conflict" href="#camp-wofford-college"><span class="chip-name">Wofford</span><span class="chip-sep">·</span>Jul 17<span class="chip-sep">·</span>Unranked</a><a class="chip rg-mtn conflict" href="#camp-united-states-air-force-academy"><span class="chip-name">Air Force</span><span class="chip-sep">·</span>Jul 17–18<span class="chip-sep">·</span>Unranked</a><a class="chip rg-mw conflict" href="#camp-university-of-dayton"><span class="chip-name">Dayton</span><span class="chip-sep">·</span>Jul 17–18<span class="chip-sep">·</span>Unranked</a><a class="chip rg-car conflict" href="#camp-wake-forest-university"><span class="chip-name">Wake Forest</span><span class="chip-sep">·</span>Jul 17–18<span class="chip-sep">·</span>#20</a><a class="chip rg-ne unconf" href="#camp-university-of-massachusetts-amherst"><span class="chip-name">UMass</span><span class="chip-sep">·</span>Jul 18<span class="chip-sep">·</span>Unranked<span class="tag">unconfirmed</span></a></div>
+</div><div class="wk">
+  <div class="wk-label"><span class="wk-dates">Jul 24–25</span><span class="wk-sub">weekend</span><span class="wnote conflict">Same days</span></div>
+  <div class="wk-chips"><a class="chip rg-car conflict" href="#camp-university-of-north-carolina-at-asheville"><span class="chip-name">UNC Asheville</span><span class="chip-sep">·</span>Jul 24<span class="chip-sep">·</span>Unranked</a><a class="chip rg-car conflict" href="#camp-north-carolina-state-university"><span class="chip-name">NC State</span><span class="chip-sep">·</span>Jul 24–25<span class="chip-sep">·</span>Unranked</a><a class="chip rg-fl conflict" href="#camp-university-of-south-florida"><span class="chip-name">USF</span><span class="chip-sep">·</span>Jul 24–25<span class="chip-sep">·</span>Unranked</a><a class="chip rg-mw conflict" href="#camp-university-of-dayton"><span class="chip-name">Dayton</span><span class="chip-sep">·</span>Jul 25<span class="chip-sep">·</span>Unranked</a></div>
+</div><div class="wk">
+  <div class="wk-label"><span class="wk-dates">Jul 31–Aug 1</span><span class="wk-sub">weekend</span><span class="wnote conflict">Same days</span></div>
+  <div class="wk-chips"><a class="chip rg-car conflict" href="#camp-george-mason-university"><span class="chip-name">George Mason</span><span class="chip-sep">·</span>Jul 30–31<span class="chip-sep">·</span>Unranked</a><a class="chip rg-car conflict" href="#camp-university-of-south-carolina-upstate"><span class="chip-name">USC Upstate</span><span class="chip-sep">·</span>Jul 31<span class="chip-sep">·</span>Unranked</a><a class="chip rg-ne unconf" href="#camp-university-of-massachusetts-amherst"><span class="chip-name">UMass</span><span class="chip-sep">·</span>Aug 1<span class="chip-sep">·</span>Unranked<span class="tag">unconfirmed</span></a></div>
+</div></div>
+</section>
+
   <section data-section="posted" aria-labelledby="h-posted">
     <h2 id="h-posted">Posted summer 2027 ID camps</h2>
     <p class="legend">National ranks are from the United Soccer Coaches poll of Nov 10, 2026.</p>
     <p class="legend">Sorted by earliest summer date. ⚠ marks a clash with MLS NEXT Cup (Jun 5–13, 2027).</p>
-    <div class="grid"><article class="card" data-region="Midwest" data-state="Missouri">
+    <div class="grid"><article class="card" id="camp-missouri-state-university" data-region="Midwest" data-state="Missouri">
   <div class="card-head">
     <h3>Missouri State University</h3>
     <p class="meta">Missouri &middot; American Conference</p>
@@ -101,7 +186,7 @@ footer{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--muted);f
   </dl>
   <p class="flag">⚠ Overlaps MLS NEXT Cup (Jun 5–13, 2027)</p>
   <div class="btns"><a class="btn" href="https://register.ryzer.com/camp.cfm?sport=7&amp;id=346852" target="_blank" rel="noopener">Register</a></div>
-</article><article class="card" data-region="Mid-Atlantic/Carolinas" data-state="North Carolina">
+</article><article class="card" id="camp-university-of-north-carolina-at-asheville" data-region="Mid-Atlantic/Carolinas" data-state="North Carolina">
   <div class="card-head">
     <h3>University of North Carolina at Asheville</h3>
     <p class="meta">North Carolina &middot; Big South Conference</p>
@@ -115,7 +200,7 @@ footer{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--muted);f
   </dl>
   <p class="flag">⚠ Some dates overlap MLS NEXT Cup (Jun 5–13, 2027)</p>
   <div class="btns"><a class="btn" href="https://register.ryzer.com/camp.cfm?sport=7&amp;id=344393" target="_blank" rel="noopener">Register: Jun 5–6</a><a class="btn secondary" href="https://register.ryzer.com/camp.cfm?sport=7&amp;id=344399" target="_blank" rel="noopener">Register: Jul 24</a></div>
-</article><article class="card" data-region="Florida" data-state="Florida">
+</article><article class="card" id="camp-university-of-south-florida" data-region="Florida" data-state="Florida">
   <div class="card-head">
     <h3>University of South Florida</h3>
     <p class="meta">Florida &middot; American Conference</p>
@@ -129,7 +214,7 @@ footer{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--muted);f
   </dl>
   <p class="flag">⚠ Some dates overlap MLS NEXT Cup (Jun 5–13, 2027)</p>
   <div class="btns"><a class="btn" href="https://portal.campnetwork.com/Register/Register.php?camp_id=399040" target="_blank" rel="noopener">Register</a></div>
-</article><article class="card" data-region="Mid-Atlantic/Carolinas" data-state="Virginia">
+</article><article class="card" id="camp-george-mason-university" data-region="Mid-Atlantic/Carolinas" data-state="Virginia">
   <div class="card-head">
     <h3>George Mason University</h3>
     <p class="meta">Virginia &middot; Atlantic 10 Conference</p>
@@ -143,7 +228,7 @@ footer{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--muted);f
   </dl>
   <p class="flag">⚠ Some dates overlap MLS NEXT Cup (Jun 5–13, 2027)</p>
   <div class="btns"><a class="btn" href="https://register.ryzer.com/camp.cfm?id=347218&amp;ryzer=1" target="_blank" rel="noopener">Register: Jun 12–13</a><a class="btn secondary" href="https://register.ryzer.com/camp.cfm?id=347219&amp;ryzer=1" target="_blank" rel="noopener">Register: Jul 9–10</a><a class="btn secondary" href="https://register.ryzer.com/camp.cfm?id=347220&amp;ryzer=1" target="_blank" rel="noopener">Register: Jul 30–31</a></div>
-</article><article class="card" data-region="Midwest" data-state="Ohio">
+</article><article class="card" id="camp-university-of-dayton" data-region="Midwest" data-state="Ohio">
   <div class="card-head">
     <h3>University of Dayton</h3>
     <p class="meta">Ohio &middot; Atlantic 10 Conference</p>
@@ -157,7 +242,7 @@ footer{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--muted);f
   </dl>
   <p class="flag">⚠ Some dates overlap MLS NEXT Cup (Jun 5–13, 2027)</p>
   <div class="btns"><a class="btn" href="http://www.daytonsocceracademy.com" target="_blank" rel="noopener">Register</a></div>
-</article><article class="card" data-region="Mid-Atlantic/Carolinas" data-state="South Carolina">
+</article><article class="card" id="camp-wofford-college" data-region="Mid-Atlantic/Carolinas" data-state="South Carolina">
   <div class="card-head">
     <h3>Wofford College</h3>
     <p class="meta">South Carolina &middot; Southern Conference</p>
@@ -171,7 +256,7 @@ footer{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--muted);f
   </dl>
   
   <div class="btns"><a class="btn" href="https://register.ryzer.com/camp.cfm?sport=7&amp;id=338915" target="_blank" rel="noopener">Camp listing: Jun 19</a><a class="btn secondary" href="https://register.ryzer.com/camp.cfm?sport=7&amp;id=338916" target="_blank" rel="noopener">Camp listing: Jul 17</a></div>
-</article><article class="card" data-region="Midwest" data-state="Indiana">
+</article><article class="card" id="camp-indiana-university-bloomington" data-region="Midwest" data-state="Indiana">
   <div class="card-head">
     <h3>Indiana University Bloomington</h3>
     <p class="meta">Indiana &middot; Big Ten Conference</p>
@@ -185,7 +270,7 @@ footer{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--muted);f
   </dl>
   
   <div class="btns"><a class="btn" href="https://indianasoccercamp.com/service/overnight-session-1/" target="_blank" rel="noopener">Register: Jul 1–4</a><a class="btn secondary" href="https://indianasoccercamp.com/service/overnight-session-2/" target="_blank" rel="noopener">Register: Jul 8–11</a></div>
-</article><article class="card" data-region="Mountain/Texas" data-state="Colorado">
+</article><article class="card" id="camp-united-states-air-force-academy" data-region="Mountain/Texas" data-state="Colorado">
   <div class="card-head">
     <h3>United States Air Force Academy</h3>
     <p class="meta">Colorado &middot; Mountain West Conference</p>
@@ -199,7 +284,7 @@ footer{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--muted);f
   </dl>
   
   <div class="btns"><a class="btn" href="https://serviceacademysoccercamps.ryzerevents.com/" target="_blank" rel="noopener">Register</a></div>
-</article><article class="card" data-region="Mid-Atlantic/Carolinas" data-state="North Carolina">
+</article><article class="card" id="camp-wake-forest-university" data-region="Mid-Atlantic/Carolinas" data-state="North Carolina">
   <div class="card-head">
     <h3>Wake Forest University</h3>
     <p class="meta">North Carolina &middot; Atlantic Coast Conference</p>
@@ -213,7 +298,7 @@ footer{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--muted);f
   </dl>
   
   <div class="btns"><a class="btn" href="https://wakesoccercamp.com/camps/summer-id-camp-boys-only" target="_blank" rel="noopener">Register</a></div>
-</article><article class="card" data-region="Mid-Atlantic/Carolinas" data-state="North Carolina">
+</article><article class="card" id="camp-north-carolina-state-university" data-region="Mid-Atlantic/Carolinas" data-state="North Carolina">
   <div class="card-head">
     <h3>North Carolina State University</h3>
     <p class="meta">North Carolina &middot; Atlantic Coast Conference</p>
@@ -227,7 +312,7 @@ footer{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--muted);f
   </dl>
   
   <div class="btns"><a class="btn" href="https://portal.campnetwork.com/Register/Register.php?camp_id=397406" target="_blank" rel="noopener">Register</a></div>
-</article><article class="card" data-region="Mid-Atlantic/Carolinas" data-state="South Carolina">
+</article><article class="card" id="camp-university-of-south-carolina-upstate" data-region="Mid-Atlantic/Carolinas" data-state="South Carolina">
   <div class="card-head">
     <h3>University of South Carolina Upstate</h3>
     <p class="meta">South Carolina &middot; Big South Conference</p>
@@ -247,7 +332,7 @@ footer{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--muted);f
 <section data-section="unconfirmed" aria-labelledby="h-unconf">
   <h2 id="h-unconf">Unconfirmed, check the school site</h2>
   <p class="note">These dates appear only on third-party camp-listing sites. The school's own camp site doesn't show them yet.</p>
-  <div class="grid"><article class="card unconf" data-region="Northeast" data-state="Massachusetts">
+  <div class="grid"><article class="card unconf" id="camp-university-of-massachusetts-amherst" data-region="Northeast" data-state="Massachusetts">
   <div class="card-head">
     <h3>University of Massachusetts Amherst</h3>
     <p class="meta">Massachusetts &middot; The Summit League</p>
@@ -261,7 +346,7 @@ footer{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--muted);f
   </dl>
   <p class="flag">⚠ May overlap MLS NEXT Cup (Jun 5–13, 2027)</p>
   <div class="btns"><a class="btn" href="https://www.masssoccerschool.com/shop/product/716622" target="_blank" rel="noopener">Check school site: Jun 6</a><a class="btn secondary" href="https://www.masssoccerschool.com/shop/product/716623" target="_blank" rel="noopener">Check school site: Jul 18</a><a class="btn secondary" href="https://www.masssoccerschool.com/shop/product/716624" target="_blank" rel="noopener">Check school site: Aug 1</a></div>
-</article><article class="card unconf" data-region="Northeast" data-state="New Hampshire">
+</article><article class="card unconf" id="camp-dartmouth-college" data-region="Northeast" data-state="New Hampshire">
   <div class="card-head">
     <h3>Dartmouth College</h3>
     <p class="meta">New Hampshire &middot; Ivy League</p>
