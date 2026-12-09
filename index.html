@@ -17,6 +17,7 @@ header .wrap{padding:0}
 h1{font-size:1.45rem;line-height:1.25;margin:0 0 6px}
 .updated{margin:0;font-size:.95rem;color:#e3efe9}
 .summary{margin:8px 0 0;font-size:1rem}
+.glance{scroll-margin-top:12px}
 main{padding:16px 0 32px}
 .filters{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:16px}
 .filters label{display:block;font-weight:600;font-size:.9rem;margin-bottom:6px}
@@ -119,6 +120,7 @@ html{scroll-behavior:smooth}
     <h1>Summer 2027 College ID Camps: D1 Men&#x27;s Soccer</h1>
     <p class="updated">Last updated: December 9, 2026 (Eastern)</p>
     <p class="updated"><strong>Next update: Monday, December 14, 2026, around 9 AM Eastern</strong></p>
+    <p class="updated poll">National ranks are from the United Soccer Coaches poll of Nov 10, 2026.</p>
     <p class="summary">11 D1 programs have posted summer 2027 ID camp dates, plus 2 unconfirmed (out of 213 D1 men&#x27;s programs checked).</p>
     <p class="jump"><a href="#glance">See which camps overlap ↓</a></p>
   </div>
@@ -134,43 +136,8 @@ html{scroll-behavior:smooth}
     <p id="count" aria-live="polite"></p>
   </div>
 
-  <section id="glance" class="glance" aria-labelledby="h-glance">
-  <h2 id="h-glance">Summer at a glance</h2>
-  <p class="note">One row per week (Monday–Sunday), labeled by its weekend. Tap a camp to jump to its details.</p>
-  <div class="legend-row"><span class="lg"><span class="sw rg-car"></span>Mid-Atlantic/Carolinas</span><span class="lg"><span class="sw rg-ne"></span>Northeast</span><span class="lg"><span class="sw rg-mw"></span>Midwest</span><span class="lg"><span class="sw rg-mtn"></span>Mountain/Texas</span><span class="lg"><span class="sw rg-fl"></span>Florida</span><span class="lg"><span class="sw sw-cup"></span>MLS NEXT Cup</span><span class="lg"><span class="sw sw-conflict"></span>Same days as another camp</span><span class="lg"><span class="sw sw-unconf"></span>Unconfirmed</span></div>
-  <div class="weeks"><div class="wk">
-  <div class="wk-label"><span class="wk-dates">Jun 5–6</span><span class="wk-sub">weekend</span><span class="wnote conflict">Same days</span></div>
-  <div class="wk-chips"><span class="chip cup">⚽ MLS NEXT Cup · Jun 5–13</span><a class="chip rg-mw conflict cupclash" href="#camp-missouri-state-university"><span class="chip-name">Missouri State</span><span class="chip-sep">·</span>Jun 5–6<span class="chip-sep">·</span>#16<span class="tag cup-tag">⚠ Cup overlap</span></a><a class="chip rg-car conflict cupclash" href="#camp-university-of-north-carolina-at-asheville"><span class="chip-name">UNC Asheville</span><span class="chip-sep">·</span>Jun 5–6<span class="chip-sep">·</span>Unranked<span class="tag cup-tag">⚠ Cup overlap</span></a><a class="chip rg-fl conflict cupclash" href="#camp-university-of-south-florida"><span class="chip-name">USF</span><span class="chip-sep">·</span>Jun 5–6<span class="chip-sep">·</span>Unranked<span class="tag cup-tag">⚠ Cup overlap</span></a><a class="chip rg-ne unconf" href="#camp-university-of-massachusetts-amherst"><span class="chip-name">UMass</span><span class="chip-sep">·</span>Jun 6<span class="chip-sep">·</span>Unranked<span class="tag">unconfirmed</span></a></div>
-</div><div class="wk">
-  <div class="wk-label"><span class="wk-dates">Jun 12–13</span><span class="wk-sub">weekend</span><span class="wnote conflict">Same days</span></div>
-  <div class="wk-chips"><span class="chip cup">⚽ MLS NEXT Cup · Jun 5–13</span><a class="chip rg-mw conflict cupclash" href="#camp-university-of-dayton"><span class="chip-name">Dayton</span><span class="chip-sep">·</span>Jun 12–13<span class="chip-sep">·</span>Unranked<span class="tag cup-tag">⚠ Cup overlap</span></a><a class="chip rg-car conflict cupclash" href="#camp-george-mason-university"><span class="chip-name">George Mason</span><span class="chip-sep">·</span>Jun 12–13<span class="chip-sep">·</span>Unranked<span class="tag cup-tag">⚠ Cup overlap</span></a></div>
-</div><div class="wk">
-  <div class="wk-label"><span class="wk-dates">Jun 19–20</span><span class="wk-sub">weekend</span></div>
-  <div class="wk-chips"><a class="chip rg-car" href="#camp-wofford-college"><span class="chip-name">Wofford</span><span class="chip-sep">·</span>Jun 19<span class="chip-sep">·</span>Unranked</a></div>
-</div><div class="wk">
-  <div class="wk-label"><span class="wk-dates">Jun 26–27</span><span class="wk-sub">weekend</span></div>
-  <div class="wk-chips"><span class="empty">No posted camps</span></div>
-</div><div class="wk">
-  <div class="wk-label"><span class="wk-dates">Jul 3–4</span><span class="wk-sub">weekend</span></div>
-  <div class="wk-chips"><a class="chip rg-mw" href="#camp-indiana-university-bloomington"><span class="chip-name">Indiana</span><span class="chip-sep">·</span>Jul 1–4<span class="chip-sep">·</span>#3</a></div>
-</div><div class="wk">
-  <div class="wk-label"><span class="wk-dates">Jul 10–11</span><span class="wk-sub">weekend</span><span class="wnote conflict">Same days</span></div>
-  <div class="wk-chips"><a class="chip rg-ne unconf" href="#camp-dartmouth-college"><span class="chip-name">Dartmouth</span><span class="chip-sep">·</span>Jul 6–8<span class="chip-sep">·</span>Unranked<span class="tag">unconfirmed</span></a><a class="chip rg-mw conflict" href="#camp-indiana-university-bloomington"><span class="chip-name">Indiana</span><span class="chip-sep">·</span>Jul 8–11<span class="chip-sep">·</span>#3</a><a class="chip rg-car conflict" href="#camp-george-mason-university"><span class="chip-name">George Mason</span><span class="chip-sep">·</span>Jul 9–10<span class="chip-sep">·</span>Unranked</a></div>
-</div><div class="wk">
-  <div class="wk-label"><span class="wk-dates">Jul 17–18</span><span class="wk-sub">weekend</span><span class="wnote conflict">Same days</span></div>
-  <div class="wk-chips"><a class="chip rg-car conflict" href="#camp-wofford-college"><span class="chip-name">Wofford</span><span class="chip-sep">·</span>Jul 17<span class="chip-sep">·</span>Unranked</a><a class="chip rg-mtn conflict" href="#camp-united-states-air-force-academy"><span class="chip-name">Air Force</span><span class="chip-sep">·</span>Jul 17–18<span class="chip-sep">·</span>Unranked</a><a class="chip rg-mw conflict" href="#camp-university-of-dayton"><span class="chip-name">Dayton</span><span class="chip-sep">·</span>Jul 17–18<span class="chip-sep">·</span>Unranked</a><a class="chip rg-car conflict" href="#camp-wake-forest-university"><span class="chip-name">Wake Forest</span><span class="chip-sep">·</span>Jul 17–18<span class="chip-sep">·</span>#20</a><a class="chip rg-ne unconf" href="#camp-university-of-massachusetts-amherst"><span class="chip-name">UMass</span><span class="chip-sep">·</span>Jul 18<span class="chip-sep">·</span>Unranked<span class="tag">unconfirmed</span></a></div>
-</div><div class="wk">
-  <div class="wk-label"><span class="wk-dates">Jul 24–25</span><span class="wk-sub">weekend</span><span class="wnote conflict">Same days</span></div>
-  <div class="wk-chips"><a class="chip rg-car conflict" href="#camp-university-of-north-carolina-at-asheville"><span class="chip-name">UNC Asheville</span><span class="chip-sep">·</span>Jul 24<span class="chip-sep">·</span>Unranked</a><a class="chip rg-car conflict" href="#camp-north-carolina-state-university"><span class="chip-name">NC State</span><span class="chip-sep">·</span>Jul 24–25<span class="chip-sep">·</span>Unranked</a><a class="chip rg-fl conflict" href="#camp-university-of-south-florida"><span class="chip-name">USF</span><span class="chip-sep">·</span>Jul 24–25<span class="chip-sep">·</span>Unranked</a><a class="chip rg-mw conflict" href="#camp-university-of-dayton"><span class="chip-name">Dayton</span><span class="chip-sep">·</span>Jul 25<span class="chip-sep">·</span>Unranked</a></div>
-</div><div class="wk">
-  <div class="wk-label"><span class="wk-dates">Jul 31–Aug 1</span><span class="wk-sub">weekend</span><span class="wnote conflict">Same days</span></div>
-  <div class="wk-chips"><a class="chip rg-car conflict" href="#camp-george-mason-university"><span class="chip-name">George Mason</span><span class="chip-sep">·</span>Jul 30–31<span class="chip-sep">·</span>Unranked</a><a class="chip rg-car conflict" href="#camp-university-of-south-carolina-upstate"><span class="chip-name">USC Upstate</span><span class="chip-sep">·</span>Jul 31<span class="chip-sep">·</span>Unranked</a><a class="chip rg-ne unconf" href="#camp-university-of-massachusetts-amherst"><span class="chip-name">UMass</span><span class="chip-sep">·</span>Aug 1<span class="chip-sep">·</span>Unranked<span class="tag">unconfirmed</span></a></div>
-</div></div>
-</section>
-
   <section data-section="posted" aria-labelledby="h-posted">
     <h2 id="h-posted">Posted summer 2027 ID camps</h2>
-    <p class="legend">National ranks are from the United Soccer Coaches poll of Nov 10, 2026.</p>
     <p class="legend">Sorted by earliest summer date. ⚠ marks a clash with MLS NEXT Cup (Jun 5–13, 2027).</p>
     <div class="grid"><article class="card" id="camp-missouri-state-university" data-region="Midwest" data-state="Missouri">
   <div class="card-head">
@@ -361,6 +328,40 @@ html{scroll-behavior:smooth}
   
   <div class="btns"><a class="btn" href="https://biggreensoccercamps.com/" target="_blank" rel="noopener">Check school site</a></div>
 </article></div>
+</section>
+
+  <section id="glance" class="glance" aria-labelledby="h-glance">
+  <h2 id="h-glance">Summer at a glance</h2>
+  <p class="note">One row per week (Monday–Sunday), labeled by its weekend. Tap a camp to jump to its details.</p>
+  <div class="legend-row"><span class="lg"><span class="sw rg-car"></span>Mid-Atlantic/Carolinas</span><span class="lg"><span class="sw rg-ne"></span>Northeast</span><span class="lg"><span class="sw rg-mw"></span>Midwest</span><span class="lg"><span class="sw rg-mtn"></span>Mountain/Texas</span><span class="lg"><span class="sw rg-fl"></span>Florida</span><span class="lg"><span class="sw sw-cup"></span>MLS NEXT Cup</span><span class="lg"><span class="sw sw-conflict"></span>Same days as another camp</span><span class="lg"><span class="sw sw-unconf"></span>Unconfirmed</span></div>
+  <div class="weeks"><div class="wk">
+  <div class="wk-label"><span class="wk-dates">Jun 5–6</span><span class="wk-sub">weekend</span><span class="wnote conflict">Same days</span></div>
+  <div class="wk-chips"><span class="chip cup">⚽ MLS NEXT Cup · Jun 5–13</span><a class="chip rg-mw conflict cupclash" href="#camp-missouri-state-university"><span class="chip-name">Missouri State</span><span class="chip-sep">·</span>Jun 5–6<span class="chip-sep">·</span>#16<span class="tag cup-tag">⚠ Cup overlap</span></a><a class="chip rg-car conflict cupclash" href="#camp-university-of-north-carolina-at-asheville"><span class="chip-name">UNC Asheville</span><span class="chip-sep">·</span>Jun 5–6<span class="chip-sep">·</span>Unranked<span class="tag cup-tag">⚠ Cup overlap</span></a><a class="chip rg-fl conflict cupclash" href="#camp-university-of-south-florida"><span class="chip-name">USF</span><span class="chip-sep">·</span>Jun 5–6<span class="chip-sep">·</span>Unranked<span class="tag cup-tag">⚠ Cup overlap</span></a><a class="chip rg-ne unconf" href="#camp-university-of-massachusetts-amherst"><span class="chip-name">UMass</span><span class="chip-sep">·</span>Jun 6<span class="chip-sep">·</span>Unranked<span class="tag">unconfirmed</span></a></div>
+</div><div class="wk">
+  <div class="wk-label"><span class="wk-dates">Jun 12–13</span><span class="wk-sub">weekend</span><span class="wnote conflict">Same days</span></div>
+  <div class="wk-chips"><span class="chip cup">⚽ MLS NEXT Cup · Jun 5–13</span><a class="chip rg-mw conflict cupclash" href="#camp-university-of-dayton"><span class="chip-name">Dayton</span><span class="chip-sep">·</span>Jun 12–13<span class="chip-sep">·</span>Unranked<span class="tag cup-tag">⚠ Cup overlap</span></a><a class="chip rg-car conflict cupclash" href="#camp-george-mason-university"><span class="chip-name">George Mason</span><span class="chip-sep">·</span>Jun 12–13<span class="chip-sep">·</span>Unranked<span class="tag cup-tag">⚠ Cup overlap</span></a></div>
+</div><div class="wk">
+  <div class="wk-label"><span class="wk-dates">Jun 19–20</span><span class="wk-sub">weekend</span></div>
+  <div class="wk-chips"><a class="chip rg-car" href="#camp-wofford-college"><span class="chip-name">Wofford</span><span class="chip-sep">·</span>Jun 19<span class="chip-sep">·</span>Unranked</a></div>
+</div><div class="wk">
+  <div class="wk-label"><span class="wk-dates">Jun 26–27</span><span class="wk-sub">weekend</span></div>
+  <div class="wk-chips"><span class="empty">No posted camps</span></div>
+</div><div class="wk">
+  <div class="wk-label"><span class="wk-dates">Jul 3–4</span><span class="wk-sub">weekend</span></div>
+  <div class="wk-chips"><a class="chip rg-mw" href="#camp-indiana-university-bloomington"><span class="chip-name">Indiana</span><span class="chip-sep">·</span>Jul 1–4<span class="chip-sep">·</span>#3</a></div>
+</div><div class="wk">
+  <div class="wk-label"><span class="wk-dates">Jul 10–11</span><span class="wk-sub">weekend</span><span class="wnote conflict">Same days</span></div>
+  <div class="wk-chips"><a class="chip rg-ne unconf" href="#camp-dartmouth-college"><span class="chip-name">Dartmouth</span><span class="chip-sep">·</span>Jul 6–8<span class="chip-sep">·</span>Unranked<span class="tag">unconfirmed</span></a><a class="chip rg-mw conflict" href="#camp-indiana-university-bloomington"><span class="chip-name">Indiana</span><span class="chip-sep">·</span>Jul 8–11<span class="chip-sep">·</span>#3</a><a class="chip rg-car conflict" href="#camp-george-mason-university"><span class="chip-name">George Mason</span><span class="chip-sep">·</span>Jul 9–10<span class="chip-sep">·</span>Unranked</a></div>
+</div><div class="wk">
+  <div class="wk-label"><span class="wk-dates">Jul 17–18</span><span class="wk-sub">weekend</span><span class="wnote conflict">Same days</span></div>
+  <div class="wk-chips"><a class="chip rg-car conflict" href="#camp-wofford-college"><span class="chip-name">Wofford</span><span class="chip-sep">·</span>Jul 17<span class="chip-sep">·</span>Unranked</a><a class="chip rg-mtn conflict" href="#camp-united-states-air-force-academy"><span class="chip-name">Air Force</span><span class="chip-sep">·</span>Jul 17–18<span class="chip-sep">·</span>Unranked</a><a class="chip rg-mw conflict" href="#camp-university-of-dayton"><span class="chip-name">Dayton</span><span class="chip-sep">·</span>Jul 17–18<span class="chip-sep">·</span>Unranked</a><a class="chip rg-car conflict" href="#camp-wake-forest-university"><span class="chip-name">Wake Forest</span><span class="chip-sep">·</span>Jul 17–18<span class="chip-sep">·</span>#20</a><a class="chip rg-ne unconf" href="#camp-university-of-massachusetts-amherst"><span class="chip-name">UMass</span><span class="chip-sep">·</span>Jul 18<span class="chip-sep">·</span>Unranked<span class="tag">unconfirmed</span></a></div>
+</div><div class="wk">
+  <div class="wk-label"><span class="wk-dates">Jul 24–25</span><span class="wk-sub">weekend</span><span class="wnote conflict">Same days</span></div>
+  <div class="wk-chips"><a class="chip rg-car conflict" href="#camp-university-of-north-carolina-at-asheville"><span class="chip-name">UNC Asheville</span><span class="chip-sep">·</span>Jul 24<span class="chip-sep">·</span>Unranked</a><a class="chip rg-car conflict" href="#camp-north-carolina-state-university"><span class="chip-name">NC State</span><span class="chip-sep">·</span>Jul 24–25<span class="chip-sep">·</span>Unranked</a><a class="chip rg-fl conflict" href="#camp-university-of-south-florida"><span class="chip-name">USF</span><span class="chip-sep">·</span>Jul 24–25<span class="chip-sep">·</span>Unranked</a><a class="chip rg-mw conflict" href="#camp-university-of-dayton"><span class="chip-name">Dayton</span><span class="chip-sep">·</span>Jul 25<span class="chip-sep">·</span>Unranked</a></div>
+</div><div class="wk">
+  <div class="wk-label"><span class="wk-dates">Jul 31–Aug 1</span><span class="wk-sub">weekend</span><span class="wnote conflict">Same days</span></div>
+  <div class="wk-chips"><a class="chip rg-car conflict" href="#camp-george-mason-university"><span class="chip-name">George Mason</span><span class="chip-sep">·</span>Jul 30–31<span class="chip-sep">·</span>Unranked</a><a class="chip rg-car conflict" href="#camp-university-of-south-carolina-upstate"><span class="chip-name">USC Upstate</span><span class="chip-sep">·</span>Jul 31<span class="chip-sep">·</span>Unranked</a><a class="chip rg-ne unconf" href="#camp-university-of-massachusetts-amherst"><span class="chip-name">UMass</span><span class="chip-sep">·</span>Aug 1<span class="chip-sep">·</span>Unranked<span class="tag">unconfirmed</span></a></div>
+</div></div>
 </section>
 
   <details>
