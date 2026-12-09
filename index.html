@@ -29,6 +29,8 @@ h2{font-size:1.2rem;margin:22px 0 10px}
 .card.unconf{border-style:dashed;border-width:2px;border-color:#90a4ae}
 .card h3{font-size:1.15rem;margin:0}
 .meta{margin:2px 0 0;color:var(--muted);font-size:.92rem}
+.rank{display:inline-block;margin:8px 0 0;font-size:.9rem;font-weight:600;color:var(--muted);background:#f1f3f2;border-radius:6px;padding:3px 9px}
+.rank.ranked{color:#0b3d6b;background:#e4eef8}
 .badges{margin:10px 0 4px}
 .badge{display:inline-block;font-size:.82rem;font-weight:700;padding:4px 10px;border-radius:999px}
 .badge.open{background:var(--open-bg);color:var(--open-ink)}
@@ -83,11 +85,13 @@ footer{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--muted);f
 
   <section data-section="posted" aria-labelledby="h-posted">
     <h2 id="h-posted">Posted summer 2027 ID camps</h2>
+    <p class="legend">National ranks are from the United Soccer Coaches poll of Nov 10, 2026.</p>
     <p class="legend">Sorted by earliest summer date. ⚠ marks a clash with MLS NEXT Cup (Jun 5–13, 2027).</p>
     <div class="grid"><article class="card" data-region="Midwest" data-state="Missouri">
   <div class="card-head">
     <h3>Missouri State University</h3>
     <p class="meta">Missouri &middot; American Conference</p>
+    <p class="rank ranked">National rank: #16</p>
   </div>
   <div class="badges"><span class="badge open">Registration open</span></div>
   <dl>
@@ -101,6 +105,7 @@ footer{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--muted);f
   <div class="card-head">
     <h3>University of North Carolina at Asheville</h3>
     <p class="meta">North Carolina &middot; Big South Conference</p>
+    <p class="rank">National rank: Unranked (not in top 25)</p>
   </div>
   <div class="badges"><span class="badge open">Registration open</span></div>
   <dl>
@@ -114,6 +119,7 @@ footer{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--muted);f
   <div class="card-head">
     <h3>University of South Florida</h3>
     <p class="meta">Florida &middot; American Conference</p>
+    <p class="rank">National rank: Unranked (not in top 25)</p>
   </div>
   <div class="badges"><span class="badge open">Registration open</span></div>
   <dl>
@@ -127,6 +133,7 @@ footer{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--muted);f
   <div class="card-head">
     <h3>George Mason University</h3>
     <p class="meta">Virginia &middot; Atlantic 10 Conference</p>
+    <p class="rank">National rank: Unranked (not in top 25)</p>
   </div>
   <div class="badges"><span class="badge open">Registration open</span></div>
   <dl>
@@ -140,6 +147,7 @@ footer{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--muted);f
   <div class="card-head">
     <h3>University of Dayton</h3>
     <p class="meta">Ohio &middot; Atlantic 10 Conference</p>
+    <p class="rank">National rank: Unranked (not in top 25)</p>
   </div>
   <div class="badges"><span class="badge open">Registration open</span></div>
   <dl>
@@ -153,6 +161,7 @@ footer{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--muted);f
   <div class="card-head">
     <h3>Wofford College</h3>
     <p class="meta">South Carolina &middot; Southern Conference</p>
+    <p class="rank">National rank: Unranked (not in top 25)</p>
   </div>
   <div class="badges"><span class="badge pending">Listed, registration not open yet</span></div>
   <dl>
@@ -166,6 +175,7 @@ footer{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--muted);f
   <div class="card-head">
     <h3>Indiana University Bloomington</h3>
     <p class="meta">Indiana &middot; Big Ten Conference</p>
+    <p class="rank ranked">National rank: #3</p>
   </div>
   <div class="badges"><span class="badge open">Registration open</span></div>
   <dl>
@@ -179,6 +189,7 @@ footer{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--muted);f
   <div class="card-head">
     <h3>United States Air Force Academy</h3>
     <p class="meta">Colorado &middot; Mountain West Conference</p>
+    <p class="rank">National rank: Unranked (not in top 25)</p>
   </div>
   <div class="badges"><span class="badge open">Registration open</span></div>
   <dl>
@@ -192,6 +203,7 @@ footer{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--muted);f
   <div class="card-head">
     <h3>Wake Forest University</h3>
     <p class="meta">North Carolina &middot; Atlantic Coast Conference</p>
+    <p class="rank ranked">National rank: #20</p>
   </div>
   <div class="badges"><span class="badge open">Registration open</span></div>
   <dl>
@@ -205,6 +217,7 @@ footer{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--muted);f
   <div class="card-head">
     <h3>North Carolina State University</h3>
     <p class="meta">North Carolina &middot; Atlantic Coast Conference</p>
+    <p class="rank">National rank: Unranked (not in top 25)</p>
   </div>
   <div class="badges"><span class="badge open">Registration open</span></div>
   <dl>
@@ -218,6 +231,7 @@ footer{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--muted);f
   <div class="card-head">
     <h3>University of South Carolina Upstate</h3>
     <p class="meta">South Carolina &middot; Big South Conference</p>
+    <p class="rank">National rank: Unranked (not in top 25)</p>
   </div>
   <div class="badges"><span class="badge pending">Listed, registration not open yet</span></div>
   <dl>
@@ -237,6 +251,7 @@ footer{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--muted);f
   <div class="card-head">
     <h3>University of Massachusetts Amherst</h3>
     <p class="meta">Massachusetts &middot; The Summit League</p>
+    <p class="rank">National rank: Unranked (not in top 25)</p>
   </div>
   <div class="badges"><span class="badge warn">Unconfirmed</span></div>
   <dl>
@@ -250,6 +265,7 @@ footer{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--muted);f
   <div class="card-head">
     <h3>Dartmouth College</h3>
     <p class="meta">New Hampshire &middot; Ivy League</p>
+    <p class="rank">National rank: Unranked (not in top 25)</p>
   </div>
   <div class="badges"><span class="badge warn">Unconfirmed</span></div>
   <dl>
